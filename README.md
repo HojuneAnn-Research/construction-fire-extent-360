@@ -14,7 +14,7 @@ The study predicts the potential extent of the fire from a single 360° image. I
 
 ## Paper
 
-> **Potential fire extent on construction sites from stored-material size in a single 360° image with laser-scan validation**<br>
+> **Potential fire extent on construction sites predicted from room and stack sizes in one 360° image**<br>
 > Hojune Ann, Dongkyu Hwang, Jong-Jae Lee. Sejong University, Seoul, Republic of Korea. Manuscript in preparation for submission.
 
 The study continues two earlier papers, which show whether a fire can start:
@@ -29,11 +29,28 @@ This repository holds the code, the data and the results of the new paper. The c
 | | |
 |---|---|
 | Room, 382 scenes of nine sites | 88 % median overlap with the laser scan (61 to 75 % for published networks) |
-| Stacks, 58 objects | 0.14 m median error of the position, 5.5 % of the ignition distance |
-| Extent of the fire, 66 scenes with stored boards | same class as from the laser scan in 52 scenes with the outlines of SAM 3 after a check by the user, and in 56 scenes with 13 missed stacks drawn by hand |
+| Stacks of boards and insulation, 37 objects | 0.14 m median error of the position, 5.5 % of the ignition distance |
+| Extent of the fire, 66 scenes with stored boards | same class as from the laser scan in 52 scenes with the outlines of SAM 3 after a review by the user, compared with 32 to 34 scenes for published layout networks with one typical size per type of stack. With 13 missed stacks drawn by hand, 56 scenes |
+| Rooms of a layout network fine-tuned on laser scans of sites, 35 scenes of the independent test | with the same stacks, same class in 26 scenes, compared with 24 for the proposed rooms (no significant difference) |
 | FDS, 53 rooms | same class as from the equations in 50 rooms |
 
 `python results/summary.py` prints these numbers and the tables behind them. All settings, the input values of the simulations and further results are in [`docs/settings_and_further_results.pdf`](docs/settings_and_further_results.pdf), with the rooms of 24 test scenes drawn at random and the 66 scenes with stored boards.
+
+The weights of the room network were trained on synthetic sites, without photographs or laser scans as training labels. The size of the errors in these sites and the rules that close a room were set on 118 laser scans of five sites, which are not among the nine test sites of the rooms.
+
+### Scenes in the figures
+
+The first two digits of a scene number denote the site.
+
+| Figure of the paper | Scene |
+|---|---|
+| 1, polystyrene foam and its simulated fire | 03053 |
+| 2, overview of the method | 08047 |
+| 3 (a, c, d), room layout from the cues of one image | 08024 |
+| 4 (a, b) and 4 (c), rooms of the proposed method and of published networks | 03018 and 06034 |
+| 6 (a, b), boxes of the stacks | 05017 |
+| 7 (a), (b) and (c), one scene of each class | 08052, 08040 and 08047 |
+| Section 3.4, single stack in a room of 30 m² | 08000 |
 
 ## Quick start
 
@@ -96,7 +113,7 @@ A stack is taken as expanded polystyrene (EPS) unless another material is given,
 | `extent.py` | heat release, groups of stacks that ignite each other, hot layer and class |
 | `fds_input.py` | FDS input of the same room |
 | **`docs/`** | [settings and further results](docs/settings_and_further_results.pdf) (PDF) and the animations |
-| **`data/`**, **`results/`**, **`examples/`** | rooms and stacks of the 66 scenes ([description](data/README.md)); errors of all rooms and stacks, classes and simulations; one scene from the cues to the FDS input |
+| **`data/`**, **`results/`**, **`examples/`** | rooms and stacks of the 66 scenes ([description](data/README.md)); errors of all rooms and stacks, classes with these and with other rooms and stack sizes, and simulations; one scene from the cues to the FDS input |
 
 ## Reproducing the results
 

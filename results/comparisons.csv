@@ -1,0 +1,1131 @@
+scene,test,room,stacks,missed_stacks_added,extent,extent_laser
+scene_00008,sites 00 and 08,Bi-Layout,one size per type,no,whole room,one stack
+scene_08000,sites 00 and 08,Bi-Layout,one size per type,no,whole room,whole room
+scene_08004,sites 00 and 08,Bi-Layout,one size per type,no,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Bi-Layout,one size per type,no,whole room,several stacks
+scene_08006,sites 00 and 08,Bi-Layout,one size per type,no,no stored boards,one stack
+scene_08007,sites 00 and 08,Bi-Layout,one size per type,no,whole room,whole room
+scene_08008,sites 00 and 08,Bi-Layout,one size per type,no,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Bi-Layout,one size per type,no,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Bi-Layout,one size per type,no,whole room,one stack
+scene_08011,sites 00 and 08,Bi-Layout,one size per type,no,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Bi-Layout,one size per type,no,whole room,one stack
+scene_08013,sites 00 and 08,Bi-Layout,one size per type,no,whole room,whole room
+scene_08018,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08020,sites 00 and 08,Bi-Layout,one size per type,no,one stack,several stacks
+scene_08022,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08023,sites 00 and 08,Bi-Layout,one size per type,no,whole room,several stacks
+scene_08024,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08036,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08039,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08040,sites 00 and 08,Bi-Layout,one size per type,no,whole room,several stacks
+scene_08041,sites 00 and 08,Bi-Layout,one size per type,no,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Bi-Layout,one size per type,no,whole room,one stack
+scene_08043,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08044,sites 00 and 08,Bi-Layout,one size per type,no,whole room,several stacks
+scene_08047,sites 00 and 08,Bi-Layout,one size per type,no,whole room,whole room
+scene_08049,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08051,sites 00 and 08,Bi-Layout,one size per type,no,whole room,several stacks
+scene_08052,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08053,sites 00 and 08,Bi-Layout,one size per type,no,one stack,one stack
+scene_08057,sites 00 and 08,Bi-Layout,one size per type,no,whole room,several stacks
+scene_08058,sites 00 and 08,Bi-Layout,one size per type,no,no stored boards,no stored boards
+scene_03000,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_03001,independent,Bi-Layout,one size per type,no,no stored boards,no stored boards
+scene_03002,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_03004,independent,Bi-Layout,one size per type,no,no stored boards,one stack
+scene_03005,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_03015,independent,Bi-Layout,one size per type,no,no stored boards,one stack
+scene_05014,independent,Bi-Layout,one size per type,no,no stored boards,whole room
+scene_05015,independent,Bi-Layout,one size per type,no,whole room,one stack
+scene_05016,independent,Bi-Layout,one size per type,no,whole room,one stack
+scene_05017,independent,Bi-Layout,one size per type,no,whole room,several stacks
+scene_05019,independent,Bi-Layout,one size per type,no,whole room,whole room
+scene_05021,independent,Bi-Layout,one size per type,no,whole room,one stack
+scene_05022,independent,Bi-Layout,one size per type,no,no stored boards,one stack
+scene_05023,independent,Bi-Layout,one size per type,no,one stack,several stacks
+scene_05026,independent,Bi-Layout,one size per type,no,one stack,no stored boards
+scene_05028,independent,Bi-Layout,one size per type,no,whole room,several stacks
+scene_05032,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_05034,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_05035,independent,Bi-Layout,one size per type,no,several stacks,several stacks
+scene_05036,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_05037,independent,Bi-Layout,one size per type,no,whole room,several stacks
+scene_05049,independent,Bi-Layout,one size per type,no,whole room,one stack
+scene_05064,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_06034,independent,Bi-Layout,one size per type,no,several stacks,several stacks
+scene_06053,independent,Bi-Layout,one size per type,no,no stored boards,no stored boards
+scene_06054,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_06057,independent,Bi-Layout,one size per type,no,whole room,one stack
+scene_06064,independent,Bi-Layout,one size per type,no,one stack,one stack
+scene_03034,independent,Bi-Layout,one size per type,no,no stored boards,one stack
+scene_03035,independent,Bi-Layout,one size per type,no,no stored boards,one stack
+scene_03051,independent,Bi-Layout,one size per type,no,no stored boards,one stack
+scene_03052,independent,Bi-Layout,one size per type,no,whole room,one stack
+scene_03053,independent,Bi-Layout,one size per type,no,whole room,whole room
+scene_03054,independent,Bi-Layout,one size per type,no,no stored boards,one stack
+scene_03055,independent,Bi-Layout,one size per type,no,whole room,one stack
+scene_00008,sites 00 and 08,uLayout,one size per type,no,whole room,one stack
+scene_08000,sites 00 and 08,uLayout,one size per type,no,whole room,whole room
+scene_08004,sites 00 and 08,uLayout,one size per type,no,no stored boards,no stored boards
+scene_08005,sites 00 and 08,uLayout,one size per type,no,whole room,several stacks
+scene_08006,sites 00 and 08,uLayout,one size per type,no,no stored boards,one stack
+scene_08007,sites 00 and 08,uLayout,one size per type,no,whole room,whole room
+scene_08008,sites 00 and 08,uLayout,one size per type,no,no stored boards,no stored boards
+scene_08009,sites 00 and 08,uLayout,one size per type,no,no stored boards,no stored boards
+scene_08010,sites 00 and 08,uLayout,one size per type,no,whole room,one stack
+scene_08011,sites 00 and 08,uLayout,one size per type,no,no stored boards,no stored boards
+scene_08012,sites 00 and 08,uLayout,one size per type,no,whole room,one stack
+scene_08013,sites 00 and 08,uLayout,one size per type,no,whole room,whole room
+scene_08018,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08020,sites 00 and 08,uLayout,one size per type,no,one stack,several stacks
+scene_08022,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08023,sites 00 and 08,uLayout,one size per type,no,whole room,several stacks
+scene_08024,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08036,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08039,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08040,sites 00 and 08,uLayout,one size per type,no,whole room,several stacks
+scene_08041,sites 00 and 08,uLayout,one size per type,no,no stored boards,no stored boards
+scene_08042,sites 00 and 08,uLayout,one size per type,no,whole room,one stack
+scene_08043,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08044,sites 00 and 08,uLayout,one size per type,no,whole room,several stacks
+scene_08047,sites 00 and 08,uLayout,one size per type,no,whole room,whole room
+scene_08049,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08051,sites 00 and 08,uLayout,one size per type,no,whole room,several stacks
+scene_08052,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08053,sites 00 and 08,uLayout,one size per type,no,one stack,one stack
+scene_08057,sites 00 and 08,uLayout,one size per type,no,whole room,several stacks
+scene_08058,sites 00 and 08,uLayout,one size per type,no,no stored boards,no stored boards
+scene_03000,independent,uLayout,one size per type,no,one stack,one stack
+scene_03001,independent,uLayout,one size per type,no,no stored boards,no stored boards
+scene_03002,independent,uLayout,one size per type,no,one stack,one stack
+scene_03004,independent,uLayout,one size per type,no,no stored boards,one stack
+scene_03005,independent,uLayout,one size per type,no,one stack,one stack
+scene_03015,independent,uLayout,one size per type,no,no stored boards,one stack
+scene_05014,independent,uLayout,one size per type,no,no stored boards,whole room
+scene_05015,independent,uLayout,one size per type,no,whole room,one stack
+scene_05016,independent,uLayout,one size per type,no,whole room,one stack
+scene_05017,independent,uLayout,one size per type,no,whole room,several stacks
+scene_05019,independent,uLayout,one size per type,no,whole room,whole room
+scene_05021,independent,uLayout,one size per type,no,whole room,one stack
+scene_05022,independent,uLayout,one size per type,no,no stored boards,one stack
+scene_05023,independent,uLayout,one size per type,no,one stack,several stacks
+scene_05026,independent,uLayout,one size per type,no,one stack,no stored boards
+scene_05028,independent,uLayout,one size per type,no,whole room,several stacks
+scene_05032,independent,uLayout,one size per type,no,one stack,one stack
+scene_05034,independent,uLayout,one size per type,no,one stack,one stack
+scene_05035,independent,uLayout,one size per type,no,whole room,several stacks
+scene_05036,independent,uLayout,one size per type,no,one stack,one stack
+scene_05037,independent,uLayout,one size per type,no,whole room,several stacks
+scene_05049,independent,uLayout,one size per type,no,whole room,one stack
+scene_05064,independent,uLayout,one size per type,no,whole room,one stack
+scene_06034,independent,uLayout,one size per type,no,whole room,several stacks
+scene_06053,independent,uLayout,one size per type,no,no stored boards,no stored boards
+scene_06054,independent,uLayout,one size per type,no,one stack,one stack
+scene_06057,independent,uLayout,one size per type,no,whole room,one stack
+scene_06064,independent,uLayout,one size per type,no,one stack,one stack
+scene_03034,independent,uLayout,one size per type,no,no stored boards,one stack
+scene_03035,independent,uLayout,one size per type,no,one stack,one stack
+scene_03051,independent,uLayout,one size per type,no,no stored boards,one stack
+scene_03052,independent,uLayout,one size per type,no,whole room,one stack
+scene_03053,independent,uLayout,one size per type,no,whole room,whole room
+scene_03054,independent,uLayout,one size per type,no,no stored boards,one stack
+scene_03055,independent,uLayout,one size per type,no,whole room,one stack
+scene_03000,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_03001,independent,"uLayout, fine-tuned",one size per type,no,no stored boards,no stored boards
+scene_03002,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_03004,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_03005,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_03015,independent,"uLayout, fine-tuned",one size per type,no,no stored boards,one stack
+scene_05014,independent,"uLayout, fine-tuned",one size per type,no,whole room,whole room
+scene_05015,independent,"uLayout, fine-tuned",one size per type,no,whole room,one stack
+scene_05016,independent,"uLayout, fine-tuned",one size per type,no,whole room,one stack
+scene_05017,independent,"uLayout, fine-tuned",one size per type,no,whole room,several stacks
+scene_05019,independent,"uLayout, fine-tuned",one size per type,no,whole room,whole room
+scene_05021,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_05022,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_05023,independent,"uLayout, fine-tuned",one size per type,no,one stack,several stacks
+scene_05026,independent,"uLayout, fine-tuned",one size per type,no,one stack,no stored boards
+scene_05028,independent,"uLayout, fine-tuned",one size per type,no,whole room,several stacks
+scene_05032,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_05034,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_05035,independent,"uLayout, fine-tuned",one size per type,no,several stacks,several stacks
+scene_05036,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_05037,independent,"uLayout, fine-tuned",one size per type,no,several stacks,several stacks
+scene_05049,independent,"uLayout, fine-tuned",one size per type,no,whole room,one stack
+scene_05064,independent,"uLayout, fine-tuned",one size per type,no,whole room,one stack
+scene_06034,independent,"uLayout, fine-tuned",one size per type,no,several stacks,several stacks
+scene_06053,independent,"uLayout, fine-tuned",one size per type,no,no stored boards,no stored boards
+scene_06054,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_06057,independent,"uLayout, fine-tuned",one size per type,no,whole room,one stack
+scene_06064,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_03034,independent,"uLayout, fine-tuned",one size per type,no,no stored boards,one stack
+scene_03035,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_03051,independent,"uLayout, fine-tuned",one size per type,no,no stored boards,one stack
+scene_03052,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_03053,independent,"uLayout, fine-tuned",one size per type,no,whole room,whole room
+scene_03054,independent,"uLayout, fine-tuned",one size per type,no,no stored boards,one stack
+scene_03055,independent,"uLayout, fine-tuned",one size per type,no,one stack,one stack
+scene_00008,sites 00 and 08,Proposed,one size per type,no,whole room,one stack
+scene_08000,sites 00 and 08,Proposed,one size per type,no,whole room,whole room
+scene_08004,sites 00 and 08,Proposed,one size per type,no,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Proposed,one size per type,no,whole room,several stacks
+scene_08006,sites 00 and 08,Proposed,one size per type,no,no stored boards,one stack
+scene_08007,sites 00 and 08,Proposed,one size per type,no,whole room,whole room
+scene_08008,sites 00 and 08,Proposed,one size per type,no,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Proposed,one size per type,no,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Proposed,one size per type,no,whole room,one stack
+scene_08011,sites 00 and 08,Proposed,one size per type,no,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Proposed,one size per type,no,whole room,one stack
+scene_08013,sites 00 and 08,Proposed,one size per type,no,whole room,whole room
+scene_08018,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08020,sites 00 and 08,Proposed,one size per type,no,one stack,several stacks
+scene_08022,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08023,sites 00 and 08,Proposed,one size per type,no,one stack,several stacks
+scene_08024,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08036,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08039,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08040,sites 00 and 08,Proposed,one size per type,no,several stacks,several stacks
+scene_08041,sites 00 and 08,Proposed,one size per type,no,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Proposed,one size per type,no,whole room,one stack
+scene_08043,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08044,sites 00 and 08,Proposed,one size per type,no,several stacks,several stacks
+scene_08047,sites 00 and 08,Proposed,one size per type,no,whole room,whole room
+scene_08049,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08051,sites 00 and 08,Proposed,one size per type,no,several stacks,several stacks
+scene_08052,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08053,sites 00 and 08,Proposed,one size per type,no,one stack,one stack
+scene_08057,sites 00 and 08,Proposed,one size per type,no,whole room,several stacks
+scene_08058,sites 00 and 08,Proposed,one size per type,no,no stored boards,no stored boards
+scene_03000,independent,Proposed,one size per type,no,one stack,one stack
+scene_03001,independent,Proposed,one size per type,no,no stored boards,no stored boards
+scene_03002,independent,Proposed,one size per type,no,one stack,one stack
+scene_03004,independent,Proposed,one size per type,no,one stack,one stack
+scene_03005,independent,Proposed,one size per type,no,one stack,one stack
+scene_03015,independent,Proposed,one size per type,no,no stored boards,one stack
+scene_05014,independent,Proposed,one size per type,no,one stack,whole room
+scene_05015,independent,Proposed,one size per type,no,whole room,one stack
+scene_05016,independent,Proposed,one size per type,no,whole room,one stack
+scene_05017,independent,Proposed,one size per type,no,whole room,several stacks
+scene_05019,independent,Proposed,one size per type,no,whole room,whole room
+scene_05021,independent,Proposed,one size per type,no,whole room,one stack
+scene_05022,independent,Proposed,one size per type,no,several stacks,one stack
+scene_05023,independent,Proposed,one size per type,no,one stack,several stacks
+scene_05026,independent,Proposed,one size per type,no,one stack,no stored boards
+scene_05028,independent,Proposed,one size per type,no,several stacks,several stacks
+scene_05032,independent,Proposed,one size per type,no,one stack,one stack
+scene_05034,independent,Proposed,one size per type,no,one stack,one stack
+scene_05035,independent,Proposed,one size per type,no,several stacks,several stacks
+scene_05036,independent,Proposed,one size per type,no,one stack,one stack
+scene_05037,independent,Proposed,one size per type,no,several stacks,several stacks
+scene_05049,independent,Proposed,one size per type,no,whole room,one stack
+scene_05064,independent,Proposed,one size per type,no,whole room,one stack
+scene_06034,independent,Proposed,one size per type,no,several stacks,several stacks
+scene_06053,independent,Proposed,one size per type,no,no stored boards,no stored boards
+scene_06054,independent,Proposed,one size per type,no,one stack,one stack
+scene_06057,independent,Proposed,one size per type,no,whole room,one stack
+scene_06064,independent,Proposed,one size per type,no,one stack,one stack
+scene_03034,independent,Proposed,one size per type,no,no stored boards,one stack
+scene_03035,independent,Proposed,one size per type,no,one stack,one stack
+scene_03051,independent,Proposed,one size per type,no,no stored boards,one stack
+scene_03052,independent,Proposed,one size per type,no,one stack,one stack
+scene_03053,independent,Proposed,one size per type,no,whole room,whole room
+scene_03054,independent,Proposed,one size per type,no,no stored boards,one stack
+scene_03055,independent,Proposed,one size per type,no,one stack,one stack
+scene_00008,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08000,sites 00 and 08,Bi-Layout,from the image,no,whole room,whole room
+scene_08004,sites 00 and 08,Bi-Layout,from the image,no,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Bi-Layout,from the image,no,whole room,several stacks
+scene_08006,sites 00 and 08,Bi-Layout,from the image,no,no stored boards,one stack
+scene_08007,sites 00 and 08,Bi-Layout,from the image,no,whole room,whole room
+scene_08008,sites 00 and 08,Bi-Layout,from the image,no,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Bi-Layout,from the image,no,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08011,sites 00 and 08,Bi-Layout,from the image,no,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Bi-Layout,from the image,no,whole room,one stack
+scene_08013,sites 00 and 08,Bi-Layout,from the image,no,whole room,whole room
+scene_08018,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08020,sites 00 and 08,Bi-Layout,from the image,no,several stacks,several stacks
+scene_08022,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08023,sites 00 and 08,Bi-Layout,from the image,no,one stack,several stacks
+scene_08024,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08036,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08039,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08040,sites 00 and 08,Bi-Layout,from the image,no,several stacks,several stacks
+scene_08041,sites 00 and 08,Bi-Layout,from the image,no,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08043,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08044,sites 00 and 08,Bi-Layout,from the image,no,whole room,several stacks
+scene_08047,sites 00 and 08,Bi-Layout,from the image,no,whole room,whole room
+scene_08049,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08051,sites 00 and 08,Bi-Layout,from the image,no,whole room,several stacks
+scene_08052,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08053,sites 00 and 08,Bi-Layout,from the image,no,one stack,one stack
+scene_08057,sites 00 and 08,Bi-Layout,from the image,no,several stacks,several stacks
+scene_08058,sites 00 and 08,Bi-Layout,from the image,no,no stored boards,no stored boards
+scene_03000,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_03001,independent,Bi-Layout,from the image,no,no stored boards,no stored boards
+scene_03002,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_03004,independent,Bi-Layout,from the image,no,no stored boards,one stack
+scene_03005,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_03015,independent,Bi-Layout,from the image,no,no stored boards,one stack
+scene_05014,independent,Bi-Layout,from the image,no,no stored boards,whole room
+scene_05015,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_05016,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_05017,independent,Bi-Layout,from the image,no,whole room,several stacks
+scene_05019,independent,Bi-Layout,from the image,no,one stack,whole room
+scene_05021,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_05022,independent,Bi-Layout,from the image,no,no stored boards,one stack
+scene_05023,independent,Bi-Layout,from the image,no,one stack,several stacks
+scene_05026,independent,Bi-Layout,from the image,no,one stack,no stored boards
+scene_05028,independent,Bi-Layout,from the image,no,whole room,several stacks
+scene_05032,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_05034,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_05035,independent,Bi-Layout,from the image,no,several stacks,several stacks
+scene_05036,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_05037,independent,Bi-Layout,from the image,no,several stacks,several stacks
+scene_05049,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_05064,independent,Bi-Layout,from the image,no,whole room,one stack
+scene_06034,independent,Bi-Layout,from the image,no,several stacks,several stacks
+scene_06053,independent,Bi-Layout,from the image,no,no stored boards,no stored boards
+scene_06054,independent,Bi-Layout,from the image,no,whole room,one stack
+scene_06057,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_06064,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_03034,independent,Bi-Layout,from the image,no,no stored boards,one stack
+scene_03035,independent,Bi-Layout,from the image,no,no stored boards,one stack
+scene_03051,independent,Bi-Layout,from the image,no,no stored boards,one stack
+scene_03052,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_03053,independent,Bi-Layout,from the image,no,whole room,whole room
+scene_03054,independent,Bi-Layout,from the image,no,no stored boards,one stack
+scene_03055,independent,Bi-Layout,from the image,no,one stack,one stack
+scene_00008,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08000,sites 00 and 08,uLayout,from the image,no,whole room,whole room
+scene_08004,sites 00 and 08,uLayout,from the image,no,no stored boards,no stored boards
+scene_08005,sites 00 and 08,uLayout,from the image,no,whole room,several stacks
+scene_08006,sites 00 and 08,uLayout,from the image,no,no stored boards,one stack
+scene_08007,sites 00 and 08,uLayout,from the image,no,whole room,whole room
+scene_08008,sites 00 and 08,uLayout,from the image,no,no stored boards,no stored boards
+scene_08009,sites 00 and 08,uLayout,from the image,no,no stored boards,no stored boards
+scene_08010,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08011,sites 00 and 08,uLayout,from the image,no,no stored boards,no stored boards
+scene_08012,sites 00 and 08,uLayout,from the image,no,no stored boards,one stack
+scene_08013,sites 00 and 08,uLayout,from the image,no,whole room,whole room
+scene_08018,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08020,sites 00 and 08,uLayout,from the image,no,several stacks,several stacks
+scene_08022,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08023,sites 00 and 08,uLayout,from the image,no,whole room,several stacks
+scene_08024,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08036,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08039,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08040,sites 00 and 08,uLayout,from the image,no,several stacks,several stacks
+scene_08041,sites 00 and 08,uLayout,from the image,no,no stored boards,no stored boards
+scene_08042,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08043,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08044,sites 00 and 08,uLayout,from the image,no,whole room,several stacks
+scene_08047,sites 00 and 08,uLayout,from the image,no,whole room,whole room
+scene_08049,sites 00 and 08,uLayout,from the image,no,no stored boards,one stack
+scene_08051,sites 00 and 08,uLayout,from the image,no,whole room,several stacks
+scene_08052,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08053,sites 00 and 08,uLayout,from the image,no,one stack,one stack
+scene_08057,sites 00 and 08,uLayout,from the image,no,several stacks,several stacks
+scene_08058,sites 00 and 08,uLayout,from the image,no,no stored boards,no stored boards
+scene_03000,independent,uLayout,from the image,no,one stack,one stack
+scene_03001,independent,uLayout,from the image,no,no stored boards,no stored boards
+scene_03002,independent,uLayout,from the image,no,one stack,one stack
+scene_03004,independent,uLayout,from the image,no,no stored boards,one stack
+scene_03005,independent,uLayout,from the image,no,one stack,one stack
+scene_03015,independent,uLayout,from the image,no,no stored boards,one stack
+scene_05014,independent,uLayout,from the image,no,no stored boards,whole room
+scene_05015,independent,uLayout,from the image,no,one stack,one stack
+scene_05016,independent,uLayout,from the image,no,one stack,one stack
+scene_05017,independent,uLayout,from the image,no,several stacks,several stacks
+scene_05019,independent,uLayout,from the image,no,one stack,whole room
+scene_05021,independent,uLayout,from the image,no,one stack,one stack
+scene_05022,independent,uLayout,from the image,no,no stored boards,one stack
+scene_05023,independent,uLayout,from the image,no,one stack,several stacks
+scene_05026,independent,uLayout,from the image,no,one stack,no stored boards
+scene_05028,independent,uLayout,from the image,no,whole room,several stacks
+scene_05032,independent,uLayout,from the image,no,one stack,one stack
+scene_05034,independent,uLayout,from the image,no,one stack,one stack
+scene_05035,independent,uLayout,from the image,no,several stacks,several stacks
+scene_05036,independent,uLayout,from the image,no,one stack,one stack
+scene_05037,independent,uLayout,from the image,no,several stacks,several stacks
+scene_05049,independent,uLayout,from the image,no,one stack,one stack
+scene_05064,independent,uLayout,from the image,no,whole room,one stack
+scene_06034,independent,uLayout,from the image,no,several stacks,several stacks
+scene_06053,independent,uLayout,from the image,no,no stored boards,no stored boards
+scene_06054,independent,uLayout,from the image,no,whole room,one stack
+scene_06057,independent,uLayout,from the image,no,one stack,one stack
+scene_06064,independent,uLayout,from the image,no,one stack,one stack
+scene_03034,independent,uLayout,from the image,no,no stored boards,one stack
+scene_03035,independent,uLayout,from the image,no,one stack,one stack
+scene_03051,independent,uLayout,from the image,no,no stored boards,one stack
+scene_03052,independent,uLayout,from the image,no,one stack,one stack
+scene_03053,independent,uLayout,from the image,no,whole room,whole room
+scene_03054,independent,uLayout,from the image,no,no stored boards,one stack
+scene_03055,independent,uLayout,from the image,no,one stack,one stack
+scene_03000,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_03001,independent,"uLayout, fine-tuned",from the image,no,no stored boards,no stored boards
+scene_03002,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_03004,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_03005,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_03015,independent,"uLayout, fine-tuned",from the image,no,no stored boards,one stack
+scene_05014,independent,"uLayout, fine-tuned",from the image,no,whole room,whole room
+scene_05015,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_05016,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_05017,independent,"uLayout, fine-tuned",from the image,no,several stacks,several stacks
+scene_05019,independent,"uLayout, fine-tuned",from the image,no,one stack,whole room
+scene_05021,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_05022,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_05023,independent,"uLayout, fine-tuned",from the image,no,one stack,several stacks
+scene_05026,independent,"uLayout, fine-tuned",from the image,no,one stack,no stored boards
+scene_05028,independent,"uLayout, fine-tuned",from the image,no,several stacks,several stacks
+scene_05032,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_05034,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_05035,independent,"uLayout, fine-tuned",from the image,no,several stacks,several stacks
+scene_05036,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_05037,independent,"uLayout, fine-tuned",from the image,no,several stacks,several stacks
+scene_05049,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_05064,independent,"uLayout, fine-tuned",from the image,no,whole room,one stack
+scene_06034,independent,"uLayout, fine-tuned",from the image,no,several stacks,several stacks
+scene_06053,independent,"uLayout, fine-tuned",from the image,no,no stored boards,no stored boards
+scene_06054,independent,"uLayout, fine-tuned",from the image,no,whole room,one stack
+scene_06057,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_06064,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_03034,independent,"uLayout, fine-tuned",from the image,no,no stored boards,one stack
+scene_03035,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_03051,independent,"uLayout, fine-tuned",from the image,no,no stored boards,one stack
+scene_03052,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_03053,independent,"uLayout, fine-tuned",from the image,no,whole room,whole room
+scene_03054,independent,"uLayout, fine-tuned",from the image,no,no stored boards,one stack
+scene_03055,independent,"uLayout, fine-tuned",from the image,no,one stack,one stack
+scene_00008,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08000,sites 00 and 08,Proposed,from the image,no,whole room,whole room
+scene_08004,sites 00 and 08,Proposed,from the image,no,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Proposed,from the image,no,several stacks,several stacks
+scene_08006,sites 00 and 08,Proposed,from the image,no,no stored boards,one stack
+scene_08007,sites 00 and 08,Proposed,from the image,no,whole room,whole room
+scene_08008,sites 00 and 08,Proposed,from the image,no,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Proposed,from the image,no,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08011,sites 00 and 08,Proposed,from the image,no,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Proposed,from the image,no,several stacks,one stack
+scene_08013,sites 00 and 08,Proposed,from the image,no,whole room,whole room
+scene_08018,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08020,sites 00 and 08,Proposed,from the image,no,several stacks,several stacks
+scene_08022,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08023,sites 00 and 08,Proposed,from the image,no,one stack,several stacks
+scene_08024,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08036,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08039,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08040,sites 00 and 08,Proposed,from the image,no,several stacks,several stacks
+scene_08041,sites 00 and 08,Proposed,from the image,no,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08043,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08044,sites 00 and 08,Proposed,from the image,no,several stacks,several stacks
+scene_08047,sites 00 and 08,Proposed,from the image,no,whole room,whole room
+scene_08049,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08051,sites 00 and 08,Proposed,from the image,no,several stacks,several stacks
+scene_08052,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08053,sites 00 and 08,Proposed,from the image,no,one stack,one stack
+scene_08057,sites 00 and 08,Proposed,from the image,no,several stacks,several stacks
+scene_08058,sites 00 and 08,Proposed,from the image,no,no stored boards,no stored boards
+scene_03000,independent,Proposed,from the image,no,one stack,one stack
+scene_03001,independent,Proposed,from the image,no,no stored boards,no stored boards
+scene_03002,independent,Proposed,from the image,no,one stack,one stack
+scene_03004,independent,Proposed,from the image,no,one stack,one stack
+scene_03005,independent,Proposed,from the image,no,one stack,one stack
+scene_03015,independent,Proposed,from the image,no,no stored boards,one stack
+scene_05014,independent,Proposed,from the image,no,one stack,whole room
+scene_05015,independent,Proposed,from the image,no,one stack,one stack
+scene_05016,independent,Proposed,from the image,no,one stack,one stack
+scene_05017,independent,Proposed,from the image,no,several stacks,several stacks
+scene_05019,independent,Proposed,from the image,no,one stack,whole room
+scene_05021,independent,Proposed,from the image,no,several stacks,one stack
+scene_05022,independent,Proposed,from the image,no,several stacks,one stack
+scene_05023,independent,Proposed,from the image,no,one stack,several stacks
+scene_05026,independent,Proposed,from the image,no,one stack,no stored boards
+scene_05028,independent,Proposed,from the image,no,several stacks,several stacks
+scene_05032,independent,Proposed,from the image,no,one stack,one stack
+scene_05034,independent,Proposed,from the image,no,one stack,one stack
+scene_05035,independent,Proposed,from the image,no,several stacks,several stacks
+scene_05036,independent,Proposed,from the image,no,one stack,one stack
+scene_05037,independent,Proposed,from the image,no,several stacks,several stacks
+scene_05049,independent,Proposed,from the image,no,one stack,one stack
+scene_05064,independent,Proposed,from the image,no,whole room,one stack
+scene_06034,independent,Proposed,from the image,no,several stacks,several stacks
+scene_06053,independent,Proposed,from the image,no,no stored boards,no stored boards
+scene_06054,independent,Proposed,from the image,no,one stack,one stack
+scene_06057,independent,Proposed,from the image,no,one stack,one stack
+scene_06064,independent,Proposed,from the image,no,one stack,one stack
+scene_03034,independent,Proposed,from the image,no,no stored boards,one stack
+scene_03035,independent,Proposed,from the image,no,one stack,one stack
+scene_03051,independent,Proposed,from the image,no,no stored boards,one stack
+scene_03052,independent,Proposed,from the image,no,one stack,one stack
+scene_03053,independent,Proposed,from the image,no,whole room,whole room
+scene_03054,independent,Proposed,from the image,no,no stored boards,one stack
+scene_03055,independent,Proposed,from the image,no,one stack,one stack
+scene_00008,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08000,sites 00 and 08,Laser scan,from the image,no,whole room,whole room
+scene_08004,sites 00 and 08,Laser scan,from the image,no,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Laser scan,from the image,no,several stacks,several stacks
+scene_08006,sites 00 and 08,Laser scan,from the image,no,no stored boards,one stack
+scene_08007,sites 00 and 08,Laser scan,from the image,no,whole room,whole room
+scene_08008,sites 00 and 08,Laser scan,from the image,no,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Laser scan,from the image,no,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08011,sites 00 and 08,Laser scan,from the image,no,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08013,sites 00 and 08,Laser scan,from the image,no,whole room,whole room
+scene_08018,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08020,sites 00 and 08,Laser scan,from the image,no,several stacks,several stacks
+scene_08022,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08023,sites 00 and 08,Laser scan,from the image,no,several stacks,several stacks
+scene_08024,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08036,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08039,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08040,sites 00 and 08,Laser scan,from the image,no,several stacks,several stacks
+scene_08041,sites 00 and 08,Laser scan,from the image,no,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08043,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08044,sites 00 and 08,Laser scan,from the image,no,several stacks,several stacks
+scene_08047,sites 00 and 08,Laser scan,from the image,no,whole room,whole room
+scene_08049,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08051,sites 00 and 08,Laser scan,from the image,no,several stacks,several stacks
+scene_08052,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08053,sites 00 and 08,Laser scan,from the image,no,one stack,one stack
+scene_08057,sites 00 and 08,Laser scan,from the image,no,several stacks,several stacks
+scene_08058,sites 00 and 08,Laser scan,from the image,no,no stored boards,no stored boards
+scene_03000,independent,Laser scan,from the image,no,one stack,one stack
+scene_03001,independent,Laser scan,from the image,no,no stored boards,no stored boards
+scene_03002,independent,Laser scan,from the image,no,one stack,one stack
+scene_03004,independent,Laser scan,from the image,no,one stack,one stack
+scene_03005,independent,Laser scan,from the image,no,one stack,one stack
+scene_03015,independent,Laser scan,from the image,no,no stored boards,one stack
+scene_05014,independent,Laser scan,from the image,no,whole room,whole room
+scene_05015,independent,Laser scan,from the image,no,one stack,one stack
+scene_05016,independent,Laser scan,from the image,no,one stack,one stack
+scene_05017,independent,Laser scan,from the image,no,several stacks,several stacks
+scene_05019,independent,Laser scan,from the image,no,one stack,whole room
+scene_05021,independent,Laser scan,from the image,no,one stack,one stack
+scene_05022,independent,Laser scan,from the image,no,several stacks,one stack
+scene_05023,independent,Laser scan,from the image,no,one stack,several stacks
+scene_05026,independent,Laser scan,from the image,no,one stack,no stored boards
+scene_05028,independent,Laser scan,from the image,no,several stacks,several stacks
+scene_05032,independent,Laser scan,from the image,no,one stack,one stack
+scene_05034,independent,Laser scan,from the image,no,one stack,one stack
+scene_05035,independent,Laser scan,from the image,no,several stacks,several stacks
+scene_05036,independent,Laser scan,from the image,no,one stack,one stack
+scene_05037,independent,Laser scan,from the image,no,several stacks,several stacks
+scene_05049,independent,Laser scan,from the image,no,one stack,one stack
+scene_05064,independent,Laser scan,from the image,no,whole room,one stack
+scene_06034,independent,Laser scan,from the image,no,several stacks,several stacks
+scene_06053,independent,Laser scan,from the image,no,no stored boards,no stored boards
+scene_06054,independent,Laser scan,from the image,no,one stack,one stack
+scene_06057,independent,Laser scan,from the image,no,one stack,one stack
+scene_06064,independent,Laser scan,from the image,no,one stack,one stack
+scene_03034,independent,Laser scan,from the image,no,no stored boards,one stack
+scene_03035,independent,Laser scan,from the image,no,one stack,one stack
+scene_03051,independent,Laser scan,from the image,no,no stored boards,one stack
+scene_03052,independent,Laser scan,from the image,no,one stack,one stack
+scene_03053,independent,Laser scan,from the image,no,whole room,whole room
+scene_03054,independent,Laser scan,from the image,no,no stored boards,one stack
+scene_03055,independent,Laser scan,from the image,no,one stack,one stack
+scene_00008,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08000,sites 00 and 08,Proposed,from the laser scan,no,whole room,whole room
+scene_08004,sites 00 and 08,Proposed,from the laser scan,no,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Proposed,from the laser scan,no,several stacks,several stacks
+scene_08006,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08007,sites 00 and 08,Proposed,from the laser scan,no,whole room,whole room
+scene_08008,sites 00 and 08,Proposed,from the laser scan,no,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Proposed,from the laser scan,no,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08011,sites 00 and 08,Proposed,from the laser scan,no,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Proposed,from the laser scan,no,whole room,one stack
+scene_08013,sites 00 and 08,Proposed,from the laser scan,no,whole room,whole room
+scene_08018,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08020,sites 00 and 08,Proposed,from the laser scan,no,several stacks,several stacks
+scene_08022,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08023,sites 00 and 08,Proposed,from the laser scan,no,several stacks,several stacks
+scene_08024,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08036,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08039,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08040,sites 00 and 08,Proposed,from the laser scan,no,several stacks,several stacks
+scene_08041,sites 00 and 08,Proposed,from the laser scan,no,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08043,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08044,sites 00 and 08,Proposed,from the laser scan,no,several stacks,several stacks
+scene_08047,sites 00 and 08,Proposed,from the laser scan,no,whole room,whole room
+scene_08049,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08051,sites 00 and 08,Proposed,from the laser scan,no,several stacks,several stacks
+scene_08052,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08053,sites 00 and 08,Proposed,from the laser scan,no,one stack,one stack
+scene_08057,sites 00 and 08,Proposed,from the laser scan,no,several stacks,several stacks
+scene_08058,sites 00 and 08,Proposed,from the laser scan,no,no stored boards,no stored boards
+scene_03000,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03001,independent,Proposed,from the laser scan,no,no stored boards,no stored boards
+scene_03002,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03004,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03005,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03015,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05014,independent,Proposed,from the laser scan,no,one stack,whole room
+scene_05015,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05016,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05017,independent,Proposed,from the laser scan,no,several stacks,several stacks
+scene_05019,independent,Proposed,from the laser scan,no,whole room,whole room
+scene_05021,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05022,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05023,independent,Proposed,from the laser scan,no,several stacks,several stacks
+scene_05026,independent,Proposed,from the laser scan,no,one stack,no stored boards
+scene_05028,independent,Proposed,from the laser scan,no,several stacks,several stacks
+scene_05032,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05034,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05035,independent,Proposed,from the laser scan,no,several stacks,several stacks
+scene_05036,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05037,independent,Proposed,from the laser scan,no,several stacks,several stacks
+scene_05049,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_05064,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_06034,independent,Proposed,from the laser scan,no,several stacks,several stacks
+scene_06053,independent,Proposed,from the laser scan,no,no stored boards,no stored boards
+scene_06054,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_06057,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_06064,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03034,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03035,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03051,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03052,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03053,independent,Proposed,from the laser scan,no,whole room,whole room
+scene_03054,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_03055,independent,Proposed,from the laser scan,no,one stack,one stack
+scene_00008,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,one stack
+scene_08000,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,whole room
+scene_08004,sites 00 and 08,Bi-Layout,one size per type,yes,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_08006,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,one stack
+scene_08007,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,whole room
+scene_08008,sites 00 and 08,Bi-Layout,one size per type,yes,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Bi-Layout,one size per type,yes,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,one stack
+scene_08011,sites 00 and 08,Bi-Layout,one size per type,yes,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,one stack
+scene_08013,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,whole room
+scene_08018,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08020,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,several stacks
+scene_08022,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08023,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_08024,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08036,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08039,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08040,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_08041,sites 00 and 08,Bi-Layout,one size per type,yes,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,one stack
+scene_08043,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08044,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_08047,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,whole room
+scene_08049,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08051,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_08052,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08053,sites 00 and 08,Bi-Layout,one size per type,yes,one stack,one stack
+scene_08057,sites 00 and 08,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_08058,sites 00 and 08,Bi-Layout,one size per type,yes,no stored boards,no stored boards
+scene_03000,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_03001,independent,Bi-Layout,one size per type,yes,whole room,no stored boards
+scene_03002,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_03004,independent,Bi-Layout,one size per type,yes,no stored boards,one stack
+scene_03005,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_03015,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_05014,independent,Bi-Layout,one size per type,yes,no stored boards,whole room
+scene_05015,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_05016,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_05017,independent,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_05019,independent,Bi-Layout,one size per type,yes,whole room,whole room
+scene_05021,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_05022,independent,Bi-Layout,one size per type,yes,no stored boards,one stack
+scene_05023,independent,Bi-Layout,one size per type,yes,one stack,several stacks
+scene_05026,independent,Bi-Layout,one size per type,yes,one stack,no stored boards
+scene_05028,independent,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_05032,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_05034,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_05035,independent,Bi-Layout,one size per type,yes,several stacks,several stacks
+scene_05036,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_05037,independent,Bi-Layout,one size per type,yes,whole room,several stacks
+scene_05049,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_05064,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_06034,independent,Bi-Layout,one size per type,yes,several stacks,several stacks
+scene_06053,independent,Bi-Layout,one size per type,yes,no stored boards,no stored boards
+scene_06054,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_06057,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_06064,independent,Bi-Layout,one size per type,yes,one stack,one stack
+scene_03034,independent,Bi-Layout,one size per type,yes,no stored boards,one stack
+scene_03035,independent,Bi-Layout,one size per type,yes,no stored boards,one stack
+scene_03051,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_03052,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_03053,independent,Bi-Layout,one size per type,yes,whole room,whole room
+scene_03054,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_03055,independent,Bi-Layout,one size per type,yes,whole room,one stack
+scene_00008,sites 00 and 08,uLayout,one size per type,yes,whole room,one stack
+scene_08000,sites 00 and 08,uLayout,one size per type,yes,whole room,whole room
+scene_08004,sites 00 and 08,uLayout,one size per type,yes,no stored boards,no stored boards
+scene_08005,sites 00 and 08,uLayout,one size per type,yes,whole room,several stacks
+scene_08006,sites 00 and 08,uLayout,one size per type,yes,whole room,one stack
+scene_08007,sites 00 and 08,uLayout,one size per type,yes,whole room,whole room
+scene_08008,sites 00 and 08,uLayout,one size per type,yes,no stored boards,no stored boards
+scene_08009,sites 00 and 08,uLayout,one size per type,yes,no stored boards,no stored boards
+scene_08010,sites 00 and 08,uLayout,one size per type,yes,whole room,one stack
+scene_08011,sites 00 and 08,uLayout,one size per type,yes,no stored boards,no stored boards
+scene_08012,sites 00 and 08,uLayout,one size per type,yes,whole room,one stack
+scene_08013,sites 00 and 08,uLayout,one size per type,yes,whole room,whole room
+scene_08018,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08020,sites 00 and 08,uLayout,one size per type,yes,one stack,several stacks
+scene_08022,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08023,sites 00 and 08,uLayout,one size per type,yes,whole room,several stacks
+scene_08024,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08036,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08039,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08040,sites 00 and 08,uLayout,one size per type,yes,whole room,several stacks
+scene_08041,sites 00 and 08,uLayout,one size per type,yes,no stored boards,no stored boards
+scene_08042,sites 00 and 08,uLayout,one size per type,yes,whole room,one stack
+scene_08043,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08044,sites 00 and 08,uLayout,one size per type,yes,whole room,several stacks
+scene_08047,sites 00 and 08,uLayout,one size per type,yes,whole room,whole room
+scene_08049,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08051,sites 00 and 08,uLayout,one size per type,yes,whole room,several stacks
+scene_08052,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08053,sites 00 and 08,uLayout,one size per type,yes,one stack,one stack
+scene_08057,sites 00 and 08,uLayout,one size per type,yes,whole room,several stacks
+scene_08058,sites 00 and 08,uLayout,one size per type,yes,no stored boards,no stored boards
+scene_03000,independent,uLayout,one size per type,yes,one stack,one stack
+scene_03001,independent,uLayout,one size per type,yes,whole room,no stored boards
+scene_03002,independent,uLayout,one size per type,yes,one stack,one stack
+scene_03004,independent,uLayout,one size per type,yes,no stored boards,one stack
+scene_03005,independent,uLayout,one size per type,yes,one stack,one stack
+scene_03015,independent,uLayout,one size per type,yes,one stack,one stack
+scene_05014,independent,uLayout,one size per type,yes,no stored boards,whole room
+scene_05015,independent,uLayout,one size per type,yes,whole room,one stack
+scene_05016,independent,uLayout,one size per type,yes,whole room,one stack
+scene_05017,independent,uLayout,one size per type,yes,whole room,several stacks
+scene_05019,independent,uLayout,one size per type,yes,whole room,whole room
+scene_05021,independent,uLayout,one size per type,yes,whole room,one stack
+scene_05022,independent,uLayout,one size per type,yes,no stored boards,one stack
+scene_05023,independent,uLayout,one size per type,yes,whole room,several stacks
+scene_05026,independent,uLayout,one size per type,yes,one stack,no stored boards
+scene_05028,independent,uLayout,one size per type,yes,whole room,several stacks
+scene_05032,independent,uLayout,one size per type,yes,one stack,one stack
+scene_05034,independent,uLayout,one size per type,yes,one stack,one stack
+scene_05035,independent,uLayout,one size per type,yes,whole room,several stacks
+scene_05036,independent,uLayout,one size per type,yes,one stack,one stack
+scene_05037,independent,uLayout,one size per type,yes,whole room,several stacks
+scene_05049,independent,uLayout,one size per type,yes,whole room,one stack
+scene_05064,independent,uLayout,one size per type,yes,whole room,one stack
+scene_06034,independent,uLayout,one size per type,yes,whole room,several stacks
+scene_06053,independent,uLayout,one size per type,yes,no stored boards,no stored boards
+scene_06054,independent,uLayout,one size per type,yes,one stack,one stack
+scene_06057,independent,uLayout,one size per type,yes,whole room,one stack
+scene_06064,independent,uLayout,one size per type,yes,one stack,one stack
+scene_03034,independent,uLayout,one size per type,yes,no stored boards,one stack
+scene_03035,independent,uLayout,one size per type,yes,one stack,one stack
+scene_03051,independent,uLayout,one size per type,yes,whole room,one stack
+scene_03052,independent,uLayout,one size per type,yes,whole room,one stack
+scene_03053,independent,uLayout,one size per type,yes,whole room,whole room
+scene_03054,independent,uLayout,one size per type,yes,whole room,one stack
+scene_03055,independent,uLayout,one size per type,yes,whole room,one stack
+scene_03000,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_03001,independent,"uLayout, fine-tuned",one size per type,yes,whole room,no stored boards
+scene_03002,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_03004,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_03005,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_03015,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_05014,independent,"uLayout, fine-tuned",one size per type,yes,whole room,whole room
+scene_05015,independent,"uLayout, fine-tuned",one size per type,yes,whole room,one stack
+scene_05016,independent,"uLayout, fine-tuned",one size per type,yes,whole room,one stack
+scene_05017,independent,"uLayout, fine-tuned",one size per type,yes,whole room,several stacks
+scene_05019,independent,"uLayout, fine-tuned",one size per type,yes,whole room,whole room
+scene_05021,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_05022,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_05023,independent,"uLayout, fine-tuned",one size per type,yes,several stacks,several stacks
+scene_05026,independent,"uLayout, fine-tuned",one size per type,yes,one stack,no stored boards
+scene_05028,independent,"uLayout, fine-tuned",one size per type,yes,whole room,several stacks
+scene_05032,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_05034,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_05035,independent,"uLayout, fine-tuned",one size per type,yes,several stacks,several stacks
+scene_05036,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_05037,independent,"uLayout, fine-tuned",one size per type,yes,several stacks,several stacks
+scene_05049,independent,"uLayout, fine-tuned",one size per type,yes,whole room,one stack
+scene_05064,independent,"uLayout, fine-tuned",one size per type,yes,whole room,one stack
+scene_06034,independent,"uLayout, fine-tuned",one size per type,yes,several stacks,several stacks
+scene_06053,independent,"uLayout, fine-tuned",one size per type,yes,no stored boards,no stored boards
+scene_06054,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_06057,independent,"uLayout, fine-tuned",one size per type,yes,whole room,one stack
+scene_06064,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_03034,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_03035,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_03051,independent,"uLayout, fine-tuned",one size per type,yes,whole room,one stack
+scene_03052,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_03053,independent,"uLayout, fine-tuned",one size per type,yes,whole room,whole room
+scene_03054,independent,"uLayout, fine-tuned",one size per type,yes,whole room,one stack
+scene_03055,independent,"uLayout, fine-tuned",one size per type,yes,one stack,one stack
+scene_00008,sites 00 and 08,Proposed,one size per type,yes,whole room,one stack
+scene_08000,sites 00 and 08,Proposed,one size per type,yes,whole room,whole room
+scene_08004,sites 00 and 08,Proposed,one size per type,yes,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Proposed,one size per type,yes,whole room,several stacks
+scene_08006,sites 00 and 08,Proposed,one size per type,yes,whole room,one stack
+scene_08007,sites 00 and 08,Proposed,one size per type,yes,whole room,whole room
+scene_08008,sites 00 and 08,Proposed,one size per type,yes,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Proposed,one size per type,yes,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Proposed,one size per type,yes,whole room,one stack
+scene_08011,sites 00 and 08,Proposed,one size per type,yes,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Proposed,one size per type,yes,whole room,one stack
+scene_08013,sites 00 and 08,Proposed,one size per type,yes,whole room,whole room
+scene_08018,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08020,sites 00 and 08,Proposed,one size per type,yes,one stack,several stacks
+scene_08022,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08023,sites 00 and 08,Proposed,one size per type,yes,one stack,several stacks
+scene_08024,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08036,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08039,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08040,sites 00 and 08,Proposed,one size per type,yes,several stacks,several stacks
+scene_08041,sites 00 and 08,Proposed,one size per type,yes,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Proposed,one size per type,yes,whole room,one stack
+scene_08043,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08044,sites 00 and 08,Proposed,one size per type,yes,several stacks,several stacks
+scene_08047,sites 00 and 08,Proposed,one size per type,yes,whole room,whole room
+scene_08049,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08051,sites 00 and 08,Proposed,one size per type,yes,several stacks,several stacks
+scene_08052,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08053,sites 00 and 08,Proposed,one size per type,yes,one stack,one stack
+scene_08057,sites 00 and 08,Proposed,one size per type,yes,whole room,several stacks
+scene_08058,sites 00 and 08,Proposed,one size per type,yes,no stored boards,no stored boards
+scene_03000,independent,Proposed,one size per type,yes,one stack,one stack
+scene_03001,independent,Proposed,one size per type,yes,one stack,no stored boards
+scene_03002,independent,Proposed,one size per type,yes,one stack,one stack
+scene_03004,independent,Proposed,one size per type,yes,one stack,one stack
+scene_03005,independent,Proposed,one size per type,yes,one stack,one stack
+scene_03015,independent,Proposed,one size per type,yes,one stack,one stack
+scene_05014,independent,Proposed,one size per type,yes,one stack,whole room
+scene_05015,independent,Proposed,one size per type,yes,whole room,one stack
+scene_05016,independent,Proposed,one size per type,yes,whole room,one stack
+scene_05017,independent,Proposed,one size per type,yes,whole room,several stacks
+scene_05019,independent,Proposed,one size per type,yes,whole room,whole room
+scene_05021,independent,Proposed,one size per type,yes,whole room,one stack
+scene_05022,independent,Proposed,one size per type,yes,several stacks,one stack
+scene_05023,independent,Proposed,one size per type,yes,several stacks,several stacks
+scene_05026,independent,Proposed,one size per type,yes,one stack,no stored boards
+scene_05028,independent,Proposed,one size per type,yes,several stacks,several stacks
+scene_05032,independent,Proposed,one size per type,yes,one stack,one stack
+scene_05034,independent,Proposed,one size per type,yes,one stack,one stack
+scene_05035,independent,Proposed,one size per type,yes,several stacks,several stacks
+scene_05036,independent,Proposed,one size per type,yes,one stack,one stack
+scene_05037,independent,Proposed,one size per type,yes,several stacks,several stacks
+scene_05049,independent,Proposed,one size per type,yes,whole room,one stack
+scene_05064,independent,Proposed,one size per type,yes,whole room,one stack
+scene_06034,independent,Proposed,one size per type,yes,several stacks,several stacks
+scene_06053,independent,Proposed,one size per type,yes,no stored boards,no stored boards
+scene_06054,independent,Proposed,one size per type,yes,one stack,one stack
+scene_06057,independent,Proposed,one size per type,yes,whole room,one stack
+scene_06064,independent,Proposed,one size per type,yes,one stack,one stack
+scene_03034,independent,Proposed,one size per type,yes,one stack,one stack
+scene_03035,independent,Proposed,one size per type,yes,one stack,one stack
+scene_03051,independent,Proposed,one size per type,yes,whole room,one stack
+scene_03052,independent,Proposed,one size per type,yes,one stack,one stack
+scene_03053,independent,Proposed,one size per type,yes,whole room,whole room
+scene_03054,independent,Proposed,one size per type,yes,whole room,one stack
+scene_03055,independent,Proposed,one size per type,yes,one stack,one stack
+scene_00008,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08000,sites 00 and 08,Bi-Layout,from the image,yes,whole room,whole room
+scene_08004,sites 00 and 08,Bi-Layout,from the image,yes,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Bi-Layout,from the image,yes,whole room,several stacks
+scene_08006,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08007,sites 00 and 08,Bi-Layout,from the image,yes,whole room,whole room
+scene_08008,sites 00 and 08,Bi-Layout,from the image,yes,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Bi-Layout,from the image,yes,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08011,sites 00 and 08,Bi-Layout,from the image,yes,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Bi-Layout,from the image,yes,whole room,one stack
+scene_08013,sites 00 and 08,Bi-Layout,from the image,yes,whole room,whole room
+scene_08018,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08020,sites 00 and 08,Bi-Layout,from the image,yes,several stacks,several stacks
+scene_08022,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08023,sites 00 and 08,Bi-Layout,from the image,yes,one stack,several stacks
+scene_08024,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08036,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08039,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08040,sites 00 and 08,Bi-Layout,from the image,yes,several stacks,several stacks
+scene_08041,sites 00 and 08,Bi-Layout,from the image,yes,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08043,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08044,sites 00 and 08,Bi-Layout,from the image,yes,whole room,several stacks
+scene_08047,sites 00 and 08,Bi-Layout,from the image,yes,whole room,whole room
+scene_08049,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08051,sites 00 and 08,Bi-Layout,from the image,yes,whole room,several stacks
+scene_08052,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08053,sites 00 and 08,Bi-Layout,from the image,yes,one stack,one stack
+scene_08057,sites 00 and 08,Bi-Layout,from the image,yes,several stacks,several stacks
+scene_08058,sites 00 and 08,Bi-Layout,from the image,yes,no stored boards,no stored boards
+scene_03000,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_03001,independent,Bi-Layout,from the image,yes,one stack,no stored boards
+scene_03002,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_03004,independent,Bi-Layout,from the image,yes,no stored boards,one stack
+scene_03005,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_03015,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_05014,independent,Bi-Layout,from the image,yes,no stored boards,whole room
+scene_05015,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_05016,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_05017,independent,Bi-Layout,from the image,yes,whole room,several stacks
+scene_05019,independent,Bi-Layout,from the image,yes,one stack,whole room
+scene_05021,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_05022,independent,Bi-Layout,from the image,yes,no stored boards,one stack
+scene_05023,independent,Bi-Layout,from the image,yes,one stack,several stacks
+scene_05026,independent,Bi-Layout,from the image,yes,one stack,no stored boards
+scene_05028,independent,Bi-Layout,from the image,yes,whole room,several stacks
+scene_05032,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_05034,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_05035,independent,Bi-Layout,from the image,yes,several stacks,several stacks
+scene_05036,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_05037,independent,Bi-Layout,from the image,yes,several stacks,several stacks
+scene_05049,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_05064,independent,Bi-Layout,from the image,yes,whole room,one stack
+scene_06034,independent,Bi-Layout,from the image,yes,several stacks,several stacks
+scene_06053,independent,Bi-Layout,from the image,yes,no stored boards,no stored boards
+scene_06054,independent,Bi-Layout,from the image,yes,whole room,one stack
+scene_06057,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_06064,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_03034,independent,Bi-Layout,from the image,yes,no stored boards,one stack
+scene_03035,independent,Bi-Layout,from the image,yes,no stored boards,one stack
+scene_03051,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_03052,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_03053,independent,Bi-Layout,from the image,yes,whole room,whole room
+scene_03054,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_03055,independent,Bi-Layout,from the image,yes,one stack,one stack
+scene_00008,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08000,sites 00 and 08,uLayout,from the image,yes,whole room,whole room
+scene_08004,sites 00 and 08,uLayout,from the image,yes,no stored boards,no stored boards
+scene_08005,sites 00 and 08,uLayout,from the image,yes,whole room,several stacks
+scene_08006,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08007,sites 00 and 08,uLayout,from the image,yes,whole room,whole room
+scene_08008,sites 00 and 08,uLayout,from the image,yes,no stored boards,no stored boards
+scene_08009,sites 00 and 08,uLayout,from the image,yes,no stored boards,no stored boards
+scene_08010,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08011,sites 00 and 08,uLayout,from the image,yes,no stored boards,no stored boards
+scene_08012,sites 00 and 08,uLayout,from the image,yes,no stored boards,one stack
+scene_08013,sites 00 and 08,uLayout,from the image,yes,whole room,whole room
+scene_08018,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08020,sites 00 and 08,uLayout,from the image,yes,several stacks,several stacks
+scene_08022,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08023,sites 00 and 08,uLayout,from the image,yes,whole room,several stacks
+scene_08024,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08036,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08039,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08040,sites 00 and 08,uLayout,from the image,yes,several stacks,several stacks
+scene_08041,sites 00 and 08,uLayout,from the image,yes,no stored boards,no stored boards
+scene_08042,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08043,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08044,sites 00 and 08,uLayout,from the image,yes,whole room,several stacks
+scene_08047,sites 00 and 08,uLayout,from the image,yes,whole room,whole room
+scene_08049,sites 00 and 08,uLayout,from the image,yes,no stored boards,one stack
+scene_08051,sites 00 and 08,uLayout,from the image,yes,whole room,several stacks
+scene_08052,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08053,sites 00 and 08,uLayout,from the image,yes,one stack,one stack
+scene_08057,sites 00 and 08,uLayout,from the image,yes,several stacks,several stacks
+scene_08058,sites 00 and 08,uLayout,from the image,yes,no stored boards,no stored boards
+scene_03000,independent,uLayout,from the image,yes,one stack,one stack
+scene_03001,independent,uLayout,from the image,yes,one stack,no stored boards
+scene_03002,independent,uLayout,from the image,yes,one stack,one stack
+scene_03004,independent,uLayout,from the image,yes,no stored boards,one stack
+scene_03005,independent,uLayout,from the image,yes,one stack,one stack
+scene_03015,independent,uLayout,from the image,yes,one stack,one stack
+scene_05014,independent,uLayout,from the image,yes,no stored boards,whole room
+scene_05015,independent,uLayout,from the image,yes,one stack,one stack
+scene_05016,independent,uLayout,from the image,yes,one stack,one stack
+scene_05017,independent,uLayout,from the image,yes,several stacks,several stacks
+scene_05019,independent,uLayout,from the image,yes,one stack,whole room
+scene_05021,independent,uLayout,from the image,yes,one stack,one stack
+scene_05022,independent,uLayout,from the image,yes,no stored boards,one stack
+scene_05023,independent,uLayout,from the image,yes,one stack,several stacks
+scene_05026,independent,uLayout,from the image,yes,one stack,no stored boards
+scene_05028,independent,uLayout,from the image,yes,whole room,several stacks
+scene_05032,independent,uLayout,from the image,yes,one stack,one stack
+scene_05034,independent,uLayout,from the image,yes,one stack,one stack
+scene_05035,independent,uLayout,from the image,yes,several stacks,several stacks
+scene_05036,independent,uLayout,from the image,yes,one stack,one stack
+scene_05037,independent,uLayout,from the image,yes,several stacks,several stacks
+scene_05049,independent,uLayout,from the image,yes,one stack,one stack
+scene_05064,independent,uLayout,from the image,yes,whole room,one stack
+scene_06034,independent,uLayout,from the image,yes,several stacks,several stacks
+scene_06053,independent,uLayout,from the image,yes,no stored boards,no stored boards
+scene_06054,independent,uLayout,from the image,yes,whole room,one stack
+scene_06057,independent,uLayout,from the image,yes,one stack,one stack
+scene_06064,independent,uLayout,from the image,yes,one stack,one stack
+scene_03034,independent,uLayout,from the image,yes,no stored boards,one stack
+scene_03035,independent,uLayout,from the image,yes,one stack,one stack
+scene_03051,independent,uLayout,from the image,yes,one stack,one stack
+scene_03052,independent,uLayout,from the image,yes,one stack,one stack
+scene_03053,independent,uLayout,from the image,yes,whole room,whole room
+scene_03054,independent,uLayout,from the image,yes,one stack,one stack
+scene_03055,independent,uLayout,from the image,yes,one stack,one stack
+scene_03000,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03001,independent,"uLayout, fine-tuned",from the image,yes,one stack,no stored boards
+scene_03002,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03004,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03005,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03015,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05014,independent,"uLayout, fine-tuned",from the image,yes,whole room,whole room
+scene_05015,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05016,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05017,independent,"uLayout, fine-tuned",from the image,yes,several stacks,several stacks
+scene_05019,independent,"uLayout, fine-tuned",from the image,yes,one stack,whole room
+scene_05021,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05022,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05023,independent,"uLayout, fine-tuned",from the image,yes,one stack,several stacks
+scene_05026,independent,"uLayout, fine-tuned",from the image,yes,one stack,no stored boards
+scene_05028,independent,"uLayout, fine-tuned",from the image,yes,several stacks,several stacks
+scene_05032,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05034,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05035,independent,"uLayout, fine-tuned",from the image,yes,several stacks,several stacks
+scene_05036,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05037,independent,"uLayout, fine-tuned",from the image,yes,several stacks,several stacks
+scene_05049,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_05064,independent,"uLayout, fine-tuned",from the image,yes,whole room,one stack
+scene_06034,independent,"uLayout, fine-tuned",from the image,yes,several stacks,several stacks
+scene_06053,independent,"uLayout, fine-tuned",from the image,yes,no stored boards,no stored boards
+scene_06054,independent,"uLayout, fine-tuned",from the image,yes,whole room,one stack
+scene_06057,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_06064,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03034,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03035,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03051,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03052,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03053,independent,"uLayout, fine-tuned",from the image,yes,whole room,whole room
+scene_03054,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_03055,independent,"uLayout, fine-tuned",from the image,yes,one stack,one stack
+scene_00008,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08000,sites 00 and 08,Proposed,from the image,yes,whole room,whole room
+scene_08004,sites 00 and 08,Proposed,from the image,yes,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Proposed,from the image,yes,several stacks,several stacks
+scene_08006,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08007,sites 00 and 08,Proposed,from the image,yes,whole room,whole room
+scene_08008,sites 00 and 08,Proposed,from the image,yes,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Proposed,from the image,yes,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08011,sites 00 and 08,Proposed,from the image,yes,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Proposed,from the image,yes,several stacks,one stack
+scene_08013,sites 00 and 08,Proposed,from the image,yes,whole room,whole room
+scene_08018,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08020,sites 00 and 08,Proposed,from the image,yes,several stacks,several stacks
+scene_08022,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08023,sites 00 and 08,Proposed,from the image,yes,one stack,several stacks
+scene_08024,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08036,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08039,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08040,sites 00 and 08,Proposed,from the image,yes,several stacks,several stacks
+scene_08041,sites 00 and 08,Proposed,from the image,yes,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08043,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08044,sites 00 and 08,Proposed,from the image,yes,several stacks,several stacks
+scene_08047,sites 00 and 08,Proposed,from the image,yes,whole room,whole room
+scene_08049,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08051,sites 00 and 08,Proposed,from the image,yes,several stacks,several stacks
+scene_08052,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08053,sites 00 and 08,Proposed,from the image,yes,one stack,one stack
+scene_08057,sites 00 and 08,Proposed,from the image,yes,several stacks,several stacks
+scene_08058,sites 00 and 08,Proposed,from the image,yes,no stored boards,no stored boards
+scene_03000,independent,Proposed,from the image,yes,one stack,one stack
+scene_03001,independent,Proposed,from the image,yes,one stack,no stored boards
+scene_03002,independent,Proposed,from the image,yes,one stack,one stack
+scene_03004,independent,Proposed,from the image,yes,one stack,one stack
+scene_03005,independent,Proposed,from the image,yes,one stack,one stack
+scene_03015,independent,Proposed,from the image,yes,one stack,one stack
+scene_05014,independent,Proposed,from the image,yes,one stack,whole room
+scene_05015,independent,Proposed,from the image,yes,one stack,one stack
+scene_05016,independent,Proposed,from the image,yes,one stack,one stack
+scene_05017,independent,Proposed,from the image,yes,several stacks,several stacks
+scene_05019,independent,Proposed,from the image,yes,one stack,whole room
+scene_05021,independent,Proposed,from the image,yes,several stacks,one stack
+scene_05022,independent,Proposed,from the image,yes,several stacks,one stack
+scene_05023,independent,Proposed,from the image,yes,one stack,several stacks
+scene_05026,independent,Proposed,from the image,yes,one stack,no stored boards
+scene_05028,independent,Proposed,from the image,yes,several stacks,several stacks
+scene_05032,independent,Proposed,from the image,yes,one stack,one stack
+scene_05034,independent,Proposed,from the image,yes,one stack,one stack
+scene_05035,independent,Proposed,from the image,yes,several stacks,several stacks
+scene_05036,independent,Proposed,from the image,yes,one stack,one stack
+scene_05037,independent,Proposed,from the image,yes,several stacks,several stacks
+scene_05049,independent,Proposed,from the image,yes,one stack,one stack
+scene_05064,independent,Proposed,from the image,yes,whole room,one stack
+scene_06034,independent,Proposed,from the image,yes,several stacks,several stacks
+scene_06053,independent,Proposed,from the image,yes,no stored boards,no stored boards
+scene_06054,independent,Proposed,from the image,yes,one stack,one stack
+scene_06057,independent,Proposed,from the image,yes,one stack,one stack
+scene_06064,independent,Proposed,from the image,yes,one stack,one stack
+scene_03034,independent,Proposed,from the image,yes,one stack,one stack
+scene_03035,independent,Proposed,from the image,yes,one stack,one stack
+scene_03051,independent,Proposed,from the image,yes,one stack,one stack
+scene_03052,independent,Proposed,from the image,yes,one stack,one stack
+scene_03053,independent,Proposed,from the image,yes,whole room,whole room
+scene_03054,independent,Proposed,from the image,yes,one stack,one stack
+scene_03055,independent,Proposed,from the image,yes,one stack,one stack
+scene_00008,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08000,sites 00 and 08,Laser scan,from the image,yes,whole room,whole room
+scene_08004,sites 00 and 08,Laser scan,from the image,yes,no stored boards,no stored boards
+scene_08005,sites 00 and 08,Laser scan,from the image,yes,several stacks,several stacks
+scene_08006,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08007,sites 00 and 08,Laser scan,from the image,yes,whole room,whole room
+scene_08008,sites 00 and 08,Laser scan,from the image,yes,no stored boards,no stored boards
+scene_08009,sites 00 and 08,Laser scan,from the image,yes,no stored boards,no stored boards
+scene_08010,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08011,sites 00 and 08,Laser scan,from the image,yes,no stored boards,no stored boards
+scene_08012,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08013,sites 00 and 08,Laser scan,from the image,yes,whole room,whole room
+scene_08018,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08020,sites 00 and 08,Laser scan,from the image,yes,several stacks,several stacks
+scene_08022,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08023,sites 00 and 08,Laser scan,from the image,yes,several stacks,several stacks
+scene_08024,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08036,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08039,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08040,sites 00 and 08,Laser scan,from the image,yes,several stacks,several stacks
+scene_08041,sites 00 and 08,Laser scan,from the image,yes,no stored boards,no stored boards
+scene_08042,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08043,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08044,sites 00 and 08,Laser scan,from the image,yes,several stacks,several stacks
+scene_08047,sites 00 and 08,Laser scan,from the image,yes,whole room,whole room
+scene_08049,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08051,sites 00 and 08,Laser scan,from the image,yes,several stacks,several stacks
+scene_08052,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08053,sites 00 and 08,Laser scan,from the image,yes,one stack,one stack
+scene_08057,sites 00 and 08,Laser scan,from the image,yes,several stacks,several stacks
+scene_08058,sites 00 and 08,Laser scan,from the image,yes,no stored boards,no stored boards
+scene_03000,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03001,independent,Laser scan,from the image,yes,one stack,no stored boards
+scene_03002,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03004,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03005,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03015,independent,Laser scan,from the image,yes,one stack,one stack
+scene_05014,independent,Laser scan,from the image,yes,whole room,whole room
+scene_05015,independent,Laser scan,from the image,yes,one stack,one stack
+scene_05016,independent,Laser scan,from the image,yes,one stack,one stack
+scene_05017,independent,Laser scan,from the image,yes,several stacks,several stacks
+scene_05019,independent,Laser scan,from the image,yes,one stack,whole room
+scene_05021,independent,Laser scan,from the image,yes,one stack,one stack
+scene_05022,independent,Laser scan,from the image,yes,several stacks,one stack
+scene_05023,independent,Laser scan,from the image,yes,one stack,several stacks
+scene_05026,independent,Laser scan,from the image,yes,one stack,no stored boards
+scene_05028,independent,Laser scan,from the image,yes,several stacks,several stacks
+scene_05032,independent,Laser scan,from the image,yes,one stack,one stack
+scene_05034,independent,Laser scan,from the image,yes,one stack,one stack
+scene_05035,independent,Laser scan,from the image,yes,several stacks,several stacks
+scene_05036,independent,Laser scan,from the image,yes,one stack,one stack
+scene_05037,independent,Laser scan,from the image,yes,several stacks,several stacks
+scene_05049,independent,Laser scan,from the image,yes,one stack,one stack
+scene_05064,independent,Laser scan,from the image,yes,whole room,one stack
+scene_06034,independent,Laser scan,from the image,yes,several stacks,several stacks
+scene_06053,independent,Laser scan,from the image,yes,no stored boards,no stored boards
+scene_06054,independent,Laser scan,from the image,yes,one stack,one stack
+scene_06057,independent,Laser scan,from the image,yes,one stack,one stack
+scene_06064,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03034,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03035,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03051,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03052,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03053,independent,Laser scan,from the image,yes,whole room,whole room
+scene_03054,independent,Laser scan,from the image,yes,one stack,one stack
+scene_03055,independent,Laser scan,from the image,yes,one stack,one stack

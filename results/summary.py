@@ -4,6 +4,7 @@ Usage:  python results/summary.py
 """
 
 import os
+from math import comb
 
 import numpy as np
 import pandas as pd
@@ -25,7 +26,7 @@ rooms = table("rooms")
 for name, r in rooms.groupby("method", sort=False):
     low, high = 100 * interval(r.overlap, r.site)
     errors = [error(r[k], r[k + "_laser"]) for k in ("floor_area", "length", "width", "ceiling")]
-    line = f"{100 * r.overlap.median():3.0f} % ({low:.0f}-{high:.0f}), "
+    line = f"{100 * r.overlap.median():3.0f} % ({low:.1f}-{high:.1f}), "
     line += (
         f"{100 * (r.overlap >= 0.8).mean():3.0f} % of the rooms from 80 %,  area, length, width, "
     )
@@ -39,29 +40,68 @@ print(
 print(f"flagged {(~trusted).sum()} rooms, median {100 * own.overlap[~trusted].median():.0f} %")
 
 print("\nStacks: median position error, error and bias of the ignition distance, volume")
-for name, s in table("stacks").groupby("test", sort=False):
+stacks = table("stacks")
+first, goods = stacks.test == "sites 00 and 08", stacks.type == "other goods"
+for name, s in (
+    ("sites 00 and 08, boards and insulation", stacks[first & ~goods]),
+    ("sites 00 and 08, with other goods", stacks[first]),
+    ("independent test, boards and insulation", stacks[~first]),
+):
     a, b = s.ignition_distance, s.ignition_distance_laser
-    print(f"  {name:16s} {len(s)} objects: {s.position_error.median():.2f} m,", end=" ")
+    print(f"  {name:40s}{len(s)} objects: {s.position_error.median():.2f} m,", end=" ")
     print(f"{error(a, b):.1f} %, {100 * (a / b - 1).median():+.1f} %,", end=" ")
     print(f"{error(s.volume, s.volume_laser):.0f} %; one size per type", end=" ")
     print(f"{error(s.ignition_distance_type, b):.1f} %")
 
-print("\nExtent of the fire: image in columns, laser scan in rows")
+print("\nExtent of the fire, reviewed outlines of SAM 3: image in columns, laser scan in rows")
 extents = table("extents")
 order = ["no stored boards", "one stack", "several stacks", "whole room"]
-print(pd.crosstab(extents.extent_laser, extents.extent).loc[order, order].to_string())
-for column, name in (
-    ("extent_sam3_alone", "SAM 3 alone"),
-    ("extent", "with 13 stacks drawn by hand"),
-):
-    same = extents[column] == extents.extent_laser
+counts = pd.crosstab(extents.extent_laser, extents.extent_sam3_alone)
+print(counts.loc[order, order].to_string())
+for suffix, name in (("_sam3_alone", "SAM 3, reviewed"), ("", "with 13 stacks drawn by hand")):
+    extent = extents["extent" + suffix]
+    same = extent == extents.extent_laser
     parts = [f"{k}: {v.sum()} of {len(v)}" for k, v in same.groupby(extents.test, sort=False)]
     print(f"  {name}: {same.sum()} of {len(same)} scenes agree ({', '.join(parts)})")
+    both = extents[(extent != order[0]) & (extents.extent_laser != order[0])]
+    layer = (both["gas_temperature" + suffix] - both.gas_temperature_laser).abs().median()
+    release = error(both["heat_release" + suffix], both.heat_release_laser)
+    print(
+        f"    {len(both)} scenes with stacks in both rooms: heat release rate of the group", end=" "
+    )
+    print(f"{release:.0f} %, hot layer {layer:.0f} deg C")
 
-both = extents[(extents.extent != order[0]) & (extents.extent_laser != order[0])]
-layer = (both.gas_temperature - both.gas_temperature_laser).abs().median()
-print(f"  {len(both)} scenes with stacks in both rooms: heat release rate of the group", end=" ")
-print(f"{error(both.heat_release, both.heat_release_laser):.0f} %, hot layer {layer:.0f} deg C")
+print("\nOther rooms or one typical size per type: scenes with the class of the laser scan")
+compared = table("comparisons")
+compared["same"] = compared.extent == compared.extent_laser
+compared = compared[compared.missed_stacks_added == "no"]
+variants = {k: v.set_index("scene") for k, v in compared.groupby(["room", "stacks"], sort=False)}
+proposed = variants["Proposed", "from the image"].same
+
+
+def mcnemar(same):
+    """Exact test of the scenes in which only the proposed method or only the variant is right."""
+    reference = proposed[same.index]
+    worse, better = int((reference & ~same).sum()), int((~reference & same).sum())
+    n, tail = worse + better, sum(comb(worse + better, i) for i in range(min(worse, better) + 1))
+    return worse, better, min(1.0, 2 * tail / 2**n)
+
+
+tests = {k: mcnemar(v.same) for k, v in variants.items() if "laser" not in " ".join(k).lower()}
+del tests["Proposed", "from the image"]
+corrected, largest = {}, 0.0  # Holm, for the five tests over all 66 scenes
+five = sorted((k for k in tests if len(variants[k]) == 66), key=lambda k: tests[k][2])
+for i, k in enumerate(five):
+    largest = max(largest, (len(five) - i) * tests[k][2])
+    corrected[k] = min(1.0, largest)
+for k, v in variants.items():
+    parts = [f"{name}: {s.sum()} of {len(s)}" for name, s in v.same.groupby(v.test, sort=False)]
+    line = f"  {k[0]:20s} stacks {k[1]:19s} {v.same.sum()} of {len(v)} ({', '.join(parts)})"
+    if k in tests:
+        worse, better, p = tests[k]
+        line += f"; {worse} worse, {better} better, p = {corrected.get(k, p):.3g}"
+        line += " (Holm)" if k in corrected else ""
+    print(line)
 
 print("\nSimulations")
 runs = table("simulations")
