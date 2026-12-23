@@ -2,7 +2,7 @@
 
 Fires on construction sites often involve insulation. In 93 large fires on construction sites in South Korea between 2000 and 2019, sparks from hot work were the main source of ignition, and urethane foam and Styrofoam made up most of the combustible materials ([Ann and Koo, 2023](https://doi.org/10.3390/s23229095)). This insulation is often stored in stacks inside the building. The site manager sees the stacks but does not know how far a fire could spread. This is why we started this study.
 
-The study predicts the potential extent of the fire from a single 360° image. It finds the stacks that could burn and measures their size, the size of the room and the position of the stacks in it. From these it predicts whether a fire would stay at one stack, spread to other stacks or threaten the whole room.
+The study estimates the potential extent of the fire from a single 360° image. It finds the stacks that could burn and measures their size, the size of the room and the position of the stacks in it. From these it estimates whether a fire would stay at one stack, spread to other stacks or threaten the whole room. With the stored material recorded on the site, this gives a basis for classifying the current hazard level and for acting before a fire starts.
 
 ![Steps for one test scene](docs/overview.gif)
 
@@ -10,11 +10,11 @@ The study predicts the potential extent of the fire from a single 360° image. I
 
 ![Three test scenes with the three extents](docs/extents.gif)
 
-*One scene of each class. The class is predicted from the 360° image, and the fire below it is simulated with FDS. Fine flames and light on the surfaces were added to the simulated flames.*
+*One scene of each class. The class comes from the 360° image, and the fire below it is simulated with FDS. Fine flames and light on the surfaces were added to the simulated flames.*
 
 ## Paper
 
-> **Potential fire extent on construction sites predicted from room and stack sizes in one 360° image**<br>
+> **Potential fire extent on construction sites estimated from room and stack sizes in one 360° image**<br>
 > Hojune Ann, Dongkyu Hwang, Jong-Jae Lee. Sejong University, Seoul, Republic of Korea. Manuscript in preparation for submission.
 
 The study continues two earlier papers, which show whether a fire can start:
@@ -29,14 +29,19 @@ This repository holds the code, the data and the results of the new paper. The c
 | | |
 |---|---|
 | Room, 382 scenes of nine sites | 88 % median overlap with the laser scan (61 to 75 % for published networks) |
+| Room, 53 photographs from a real 360° camera in one building | 88 % median overlap with the floor plan (70 % for the best published network, 74 % for a network fine-tuned on laser scans of sites) |
 | Stacks of boards and insulation, 37 objects | 0.14 m median error of the position, 5.5 % of the ignition distance |
-| Extent of the fire, 66 scenes with stored boards | same class as from the laser scan in 52 scenes with the outlines of SAM 3 after a review by the user, compared with 32 to 34 scenes for published layout networks with one typical size per type of stack. With 13 missed stacks drawn by hand, 56 scenes |
+| Extent of the fire, 66 scenes with stored boards | same class as from the laser scan in 52 scenes with the outlines of SAM 3 after a review by the user, compared with 32 to 34 scenes for published layout networks with one typical size per type of stack. With 13 missing stacks drawn by hand (ten not detected by SAM 3, three discarded in the review), 56 scenes |
 | Rooms of a layout network fine-tuned on laser scans of sites, 35 scenes of the independent test | with the same stacks, same class in 26 scenes, compared with 24 for the proposed rooms (no significant difference) |
 | FDS, 53 rooms | same class as from the equations in 50 rooms |
 
-`python results/summary.py` prints these numbers and the tables behind them. All settings, the input values of the simulations and further results are in [`docs/settings_and_further_results.pdf`](docs/settings_and_further_results.pdf), with the rooms of 24 test scenes drawn at random and the 66 scenes with stored boards.
+`python results/summary.py` prints these numbers and the tables behind them. All settings, the input values of the simulations and further results are in [`docs/settings_and_further_results.pdf`](docs/settings_and_further_results.pdf), with the test on photographs from a real camera, the rooms of 24 test scenes drawn at random and the 66 scenes with stored boards.
 
 The weights of the room network were trained on synthetic sites, without photographs or laser scans as training labels. The size of the errors in these sites and the rules that close a room were set on 118 laser scans of five sites, which are not among the nine test sites of the rooms.
+
+### Photographs from a real 360° camera
+
+The photographs and the floor plans of this test belong to the [Hilti-Trimble-Oxford data set](https://github.com/Hilti-Research/hilti-trimble-slam-challenge-2026) (Centanni et al., *IEEE Robotics and Automation Letters* 11 (12), 2026, 14676–14683, [doi:10.1109/LRA.2026.3747660](https://doi.org/10.1109/LRA.2026.3747660), CC BY-NC-SA 3.0) and are not part of this repository. [`results/rooms_real_camera.csv`](results/rooms_real_camera.csv) names the recording and the time of each photograph and holds the rooms of all methods. The heights in the data set do not count from the visible floor. A first run, which took them as the camera height, gave a median overlap of only 70 %, and its results are in the last column. The camera height was then measured at the foot of the walls in the photographs, and nothing else was changed.
 
 ### Scenes in the figures
 
@@ -46,7 +51,7 @@ The first two digits of a scene number denote the site.
 |---|---|
 | 1, polystyrene foam and its simulated fire | 03053 |
 | 2, overview of the method | 08047 |
-| 3 (a, c, d), room layout from the cues of one image | 08024 |
+| 3 (a–c), room layout from the cues of one image | 08024 |
 | 4 (a, b) and 4 (c), rooms of the proposed method and of published networks | 03018 and 06034 |
 | 6 (a, b), boxes of the stacks | 05017 |
 | 7 (a), (b) and (c), one scene of each class | 08052, 08040 and 08047 |
@@ -61,7 +66,7 @@ pip install -r requirements.txt
 python examples/one_scene.py scene_08047
 ```
 
-The example starts from the depth maps, labels and line segments of the image, which are stored in `examples/scenes`. It runs the room network, closes the room, fits the stacks and predicts the extent in about half a minute without a graphics card:
+The example starts from the depth maps, labels and line segments of the image, which are stored in `examples/scenes`. It runs the room network, closes the room, fits the stacks and estimates the extent in about half a minute without a graphics card:
 
 ```
 scene_08047                      this run   paper    laser scan
@@ -75,7 +80,7 @@ It also draws the plan and writes the FDS input. The code was tested with Python
 
 ### Your own numbers
 
-The prediction needs only the corners of the room and the boxes of the stacks (m), however they were measured:
+The estimate needs only the corners of the room and the boxes of the stacks (m), however they were measured:
 
 ```python
 import sys
@@ -142,7 +147,7 @@ The programs of other teams are not part of this repository and have to be insta
 
 ## Data and licence
 
-The code is released under the MIT licence ([LICENSE](LICENSE)). The data, results and pictures are released under CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)). They are derived from the laser scans of [Rohbau3D](https://github.com/RauchLukas/rohbau3d) (Rauch and Braml, 2025, [doi:10.1038/s41597-025-05827-7](https://doi.org/10.1038/s41597-025-05827-7), CC BY 4.0), from which the panoramas were rendered. The complete scans are available from [their authors](https://doi.org/10.60776/ZWJFI4).
+The code is released under the MIT licence ([LICENSE](LICENSE)). The data, results and pictures are released under CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)). They are derived from the laser scans of [Rohbau3D](https://github.com/RauchLukas/rohbau3d) (Rauch and Braml, 2025, [doi:10.1038/s41597-025-05827-7](https://doi.org/10.1038/s41597-025-05827-7), CC BY 4.0), from which the panoramas were rendered. The complete scans are available from [their authors](https://doi.org/10.60776/ZWJFI4). The table `results/rooms_real_camera.csv` is derived from the Hilti-Trimble-Oxford data set and keeps the licence of that data set, CC BY-NC-SA 3.0.
 
 If you use this repository, please cite the paper. Its reference will be added after publication.
 

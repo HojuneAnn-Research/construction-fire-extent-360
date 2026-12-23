@@ -15,4 +15,14 @@ Changes: the panoramas were rendered from the coloured scans. Depth maps, labels
 and stacks were computed from these panoramas and from the scans. Flames and smoke in the animations
 come from fire simulations; fine flames and light on the surfaces were added.
 
+One file is an exception. results/rooms_real_camera.csv is derived from the photographs, camera positions
+and floor plans of the Hilti-Trimble-Oxford data set and is released under the licence of that data set,
+Creative Commons Attribution-NonCommercial-ShareAlike 3.0 (CC BY-NC-SA 3.0),
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+    Centanni, S., Zhang, Y., Tao, Y., Kindle, J., Neuhaus, F., Koss, T., Patel, A., Helmberger, M.,
+    Szymanska, E., Graeber, T., Fallon, M. (2026). Hilti-Trimble-Oxford Dataset: 360 Visual-Inertial
+    Benchmark With Floor Plan Priors for SLAM and Localization. IEEE Robotics and Automation Letters
+    11 (12), 14676-14683. https://doi.org/10.1109/LRA.2026.3747660
+
 The code is released under the MIT licence, see LICENSE.

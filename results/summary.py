@@ -39,6 +39,19 @@ print(
 )
 print(f"flagged {(~trusted).sum()} rooms, median {100 * own.overlap[~trusted].median():.0f} %")
 
+print("\nRooms in 53 photographs of a real 360 degree camera: overlap with the floor plan")
+photos = table("rooms_real_camera")
+for name, r in photos.groupby("method", sort=False):
+    low, high = 100 * interval(r.overlap, r.floor)
+    errors = [error(r[k], r[k + "_plan"]) for k in ("floor_area", "length", "width")]
+    line = f"{100 * r.overlap.median():3.0f} % ({low:.1f}-{high:.1f}), "
+    line += (
+        f"{100 * (r.overlap >= 0.8).mean():3.0f} % of the rooms from 80 %,  area, length, width "
+    )
+    line += " ".join(f"{e:5.1f}" for e in errors)
+    line += f"; first run, wrong camera height {100 * r.overlap_first_run.median():.0f} %"
+    print(f"  {name:50s}", line)
+
 print("\nStacks: median position error, error and bias of the ignition distance, volume")
 stacks = table("stacks")
 first, goods = stacks.test == "sites 00 and 08", stacks.type == "other goods"
