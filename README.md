@@ -1,23 +1,28 @@
-# Potential size of a construction fire from one 360° image
+# Potential fire extent on construction sites from one 360° image
 
-Insulation such as polyurethane and polystyrene foam is often stored in stacks inside buildings under construction. It burns easily, and a fire that reaches it can spread quickly ([National Fire Agency of Korea, 2025](https://m.korea.kr/news/policyNewsView.do?newsId=148939742)). The site manager sees the stacks but does not know how large the fire could become. This is why we started this study.
+Fires on construction sites often involve insulation. In 93 large fires on construction sites in South Korea between 2000 and 2019, sparks from hot work were the main source of ignition, and urethane foam and Styrofoam made up most of the combustible materials ([Ann and Koo, 2023](https://doi.org/10.3390/s23229095)). This insulation is often stored in stacks inside the building. The site manager sees the stacks but does not know how far a fire could spread. This is why we started this study.
 
-The study estimates the potential size of the fire from a single 360° image. It finds the stacks that could burn and measures their size, the size of the room and the position of the stacks in it. From these it predicts whether a fire would stay at one stack, spread to other stacks or threaten the whole room.
+The study predicts the potential extent of the fire from a single 360° image. It finds the stacks that could burn and measures their size, the size of the room and the position of the stacks in it. From these it predicts whether a fire would stay at one stack, spread to other stacks or threaten the whole room.
 
 ![Steps for one test scene](docs/overview.gif)
 
 *From one 360° image to the simulated fire, test scene 08047.*
 
-![Three test floors with the three extents](docs/extents.gif)
+![Three test scenes with the three extents](docs/extents.gif)
 
-*One floor of each class. The class is predicted from the 360° image, and the fire below it is simulated with FDS. Fine flames and light on the surfaces were added to the simulated flames.*
+*One scene of each class. The class is predicted from the 360° image, and the fire below it is simulated with FDS. Fine flames and light on the surfaces were added to the simulated flames.*
 
 ## Paper
 
-> **Extent of fire spread on construction floors predicted from a single 360° image agrees with laser scans**<br>
+> **Potential fire extent on construction sites predicted from a single 360° image with laser-scan validation**<br>
 > Hojune Ann, Dongkyu Hwang, Jong-Jae Lee. Sejong University, Seoul, Republic of Korea. Manuscript in preparation for submission.
 
-This repository holds the code, the data and the results of the paper. The code also writes each room as an input file for the Fire Dynamics Simulator (FDS).
+The study continues two earlier papers, which show whether a fire can start:
+
+- H. Ann, K. Y. Koo. Deep learning based fire risk detection on construction sites. *Sensors* 23 (2023) 9095. [doi:10.3390/s23229095](https://doi.org/10.3390/s23229095). Sparks and insulation foam in the same camera view.
+- H. Ann, D. Hwang, K. Y. Koo, J.-J. Lee. Distance-based hot-work fire risk classification on construction sites with simulation-based validation. *Fire Technology* 63 (2027) 34. [doi:10.1007/s10694-026-02044-5](https://doi.org/10.1007/s10694-026-02044-5). Distance between hot work and combustible material.
+
+This repository holds the code, the data and the results of the new paper. The code also writes each room as an input file for the Fire Dynamics Simulator (FDS).
 
 ## Results
 
@@ -80,7 +85,7 @@ A stack is taken as expanded polystyrene (EPS) unless another material is given,
 | `closing.py` | end of the room at openings and narrow passages |
 | `wall_lines.py`, `straight_walls.py` | directions of the walls from the lines of the image, and the closed sequence of straight walls |
 | `stacks_in_room.py` | the room closed again around its stacks |
-| `synthetic_floors.py`, `training.py` | generator of the synthetic floors and training of the network |
+| `synthetic_floors.py`, `training.py` | generator of the synthetic sites and training of the network |
 | `reference.py` | the same rules for the points of a laser scan |
 | **`stacks/`** | **boxes of the stacks from their outlines** |
 | `layers.py` | shape from the samples of SAM 3D Objects, fitted to the outline in 16 layers |

@@ -20,7 +20,7 @@ def interval(values, group, draws=4000, seed=0):
     return np.percentile([np.median(draw()) for _ in range(draws)], [2.5, 97.5])
 
 
-print("Rooms on the nine test sites (Table 3): overlap with the laser scan, median errors in %")
+print("Rooms on the nine test sites: overlap with the laser scan, median errors in %")
 rooms = table("rooms")
 for name, r in rooms.groupby("method", sort=False):
     low, high = 100 * interval(r.overlap, r.site)
@@ -38,7 +38,7 @@ print(
 )
 print(f"flagged {(~trusted).sum()} rooms, median {100 * own.overlap[~trusted].median():.0f} %")
 
-print("\nStacks (Table 5): median position error, error and bias of the ignition distance, volume")
+print("\nStacks: median position error, error and bias of the ignition distance, volume")
 for name, s in table("stacks").groupby("test", sort=False):
     a, b = s.ignition_distance, s.ignition_distance_laser
     print(f"  {name:16s} {len(s)} objects: {s.position_error.median():.2f} m,", end=" ")
@@ -46,7 +46,7 @@ for name, s in table("stacks").groupby("test", sort=False):
     print(f"{error(s.volume, s.volume_laser):.0f} %; one size per type", end=" ")
     print(f"{error(s.ignition_distance_type, b):.1f} %")
 
-print("\nExtent of the fire (Section 3.4): image in columns, laser scan in rows")
+print("\nExtent of the fire: image in columns, laser scan in rows")
 extents = table("extents")
 order = ["no stored boards", "one stack", "several stacks", "whole room"]
 print(pd.crosstab(extents.extent_laser, extents.extent).loc[order, order].to_string())
@@ -58,7 +58,12 @@ for column, name in (
     parts = [f"{k}: {v.sum()} of {len(v)}" for k, v in same.groupby(extents.test, sort=False)]
     print(f"  {name}: {same.sum()} of {len(same)} scenes agree ({', '.join(parts)})")
 
-print("\nSimulations (Section 3.5)")
+both = extents[(extents.extent != order[0]) & (extents.extent_laser != order[0])]
+layer = (both.gas_temperature - both.gas_temperature_laser).abs().median()
+print(f"  {len(both)} scenes with stacks in both rooms: heat release rate of the group", end=" ")
+print(f"{error(both.heat_release, both.heat_release_laser):.0f} %, hot layer {layer:.0f} deg C")
+
+print("\nSimulations")
 runs = table("simulations")
 same = runs.extent == runs.extent_simulated
 print(
