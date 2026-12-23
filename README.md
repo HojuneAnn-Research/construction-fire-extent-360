@@ -14,7 +14,7 @@ The study predicts the potential extent of the fire from a single 360° image. I
 
 ## Paper
 
-> **Potential fire extent on construction sites predicted from a single 360° image with laser-scan validation**<br>
+> **Potential fire extent on construction sites from stored-material size in a single 360° image with laser-scan validation**<br>
 > Hojune Ann, Dongkyu Hwang, Jong-Jae Lee. Sejong University, Seoul, Republic of Korea. Manuscript in preparation for submission.
 
 The study continues two earlier papers, which show whether a fire can start:
@@ -30,10 +30,10 @@ This repository holds the code, the data and the results of the new paper. The c
 |---|---|
 | Room, 382 scenes of nine sites | 88 % median overlap with the laser scan (61 to 75 % for published networks) |
 | Stacks, 58 objects | 0.14 m median error of the position, 5.5 % of the ignition distance |
-| Extent of the fire, 66 scenes with stored boards | same class as from the laser scan in 52 scenes with the outlines of SAM 3 alone, and in 56 scenes with 13 stacks drawn by hand |
+| Extent of the fire, 66 scenes with stored boards | same class as from the laser scan in 52 scenes with the outlines of SAM 3 after a check by the user, and in 56 scenes with 13 missed stacks drawn by hand |
 | FDS, 53 rooms | same class as from the equations in 50 rooms |
 
-`python results/summary.py` prints these numbers and the tables behind them.
+`python results/summary.py` prints these numbers and the tables behind them. All settings, the input values of the simulations and further results are in [`docs/settings_and_further_results.pdf`](docs/settings_and_further_results.pdf), with the rooms of 24 test scenes drawn at random and the 66 scenes with stored boards.
 
 ## Quick start
 
@@ -95,6 +95,7 @@ A stack is taken as expanded polystyrene (EPS) unless another material is given,
 | **`extent/`** | **fire** |
 | `extent.py` | heat release, groups of stacks that ignite each other, hot layer and class |
 | `fds_input.py` | FDS input of the same room |
+| **`docs/`** | [settings and further results](docs/settings_and_further_results.pdf) (PDF) and the animations |
 | **`data/`**, **`results/`**, **`examples/`** | rooms and stacks of the 66 scenes ([description](data/README.md)); errors of all rooms and stacks, classes and simulations; one scene from the cues to the FDS input |
 
 ## Reproducing the results
