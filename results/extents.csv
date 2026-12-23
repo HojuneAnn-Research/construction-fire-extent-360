@@ -1,0 +1,67 @@
+scene,test,extent,extent_sam3_alone,extent_laser,heat_release,heat_release_laser,floor_area,floor_area_laser,gas_temperature,gas_temperature_laser
+scene_00008,sites 00 and 08,one stack,one stack,one stack,0.408,0.59,57.02,59.06,127.6,155.6
+scene_03000,independent,one stack,one stack,one stack,3.147,3.251,253.08,178.98,259.4,285.1
+scene_03001,independent,one stack,no stored boards,no stored boards,0.314,0.0,30.65,32.53,116.0,20.0
+scene_03002,independent,one stack,one stack,one stack,4.771,3.201,508.25,482.71,243.0,217.6
+scene_03004,independent,one stack,one stack,one stack,1.336,2.651,492.18,538.39,141.1,200.1
+scene_03005,independent,one stack,one stack,one stack,2.123,3.431,354.82,438.38,201.0,227.8
+scene_03015,independent,one stack,no stored boards,one stack,0.838,1.892,436.18,319.61,112.0,194.7
+scene_03034,independent,one stack,no stored boards,one stack,0.587,1.078,349.94,388.46,98.5,133.7
+scene_03035,independent,one stack,one stack,one stack,1.627,1.797,253.58,240.6,189.2,187.0
+scene_03051,independent,one stack,no stored boards,one stack,1.019,1.218,34.71,38.35,232.0,252.2
+scene_03052,independent,one stack,one stack,one stack,2.082,2.676,81.76,82.84,296.8,333.7
+scene_03053,independent,whole room,whole room,whole room,7.619,8.497,39.95,43.06,553.4,558.2
+scene_03054,independent,one stack,no stored boards,one stack,1.934,2.527,59.06,66.37,292.0,329.1
+scene_03055,independent,one stack,one stack,one stack,1.085,1.118,77.91,77.4,195.8,199.7
+scene_05014,independent,one stack,one stack,whole room,2.791,2.371,70.66,35.6,342.8,379.8
+scene_05015,independent,one stack,one stack,one stack,1.616,1.676,71.25,71.35,265.0,270.6
+scene_05016,independent,one stack,one stack,one stack,1.561,1.575,71.52,70.3,259.0,261.2
+scene_05017,independent,several stacks,several stacks,several stacks,3.326,2.976,123.27,195.4,324.5,275.4
+scene_05019,independent,one stack,one stack,whole room,1.362,2.306,18.84,21.21,320.3,433.2
+scene_05021,independent,several stacks,several stacks,one stack,3.093,3.101,100.7,128.15,332.7,302.5
+scene_05022,independent,several stacks,several stacks,one stack,4.961,2.858,220.91,194.12,307.1,264.1
+scene_05023,independent,one stack,one stack,several stacks,2.609,4.759,190.38,355.88,264.7,263.5
+scene_05026,independent,one stack,one stack,no stored boards,2.957,0.0,377.04,343.7,228.0,20.0
+scene_05028,independent,several stacks,several stacks,several stacks,4.756,5.257,203.83,262.94,316.6,301.9
+scene_05032,independent,one stack,one stack,one stack,3.173,3.092,530.74,356.54,216.5,238.2
+scene_05034,independent,one stack,one stack,one stack,3.339,4.157,619.49,411.31,210.4,247.0
+scene_05035,independent,several stacks,several stacks,several stacks,8.12,7.959,622.23,339.25,273.5,316.1
+scene_05036,independent,one stack,one stack,one stack,2.913,3.527,576.92,434.45,206.0,230.5
+scene_05037,independent,several stacks,several stacks,several stacks,5.547,7.212,481.32,346.87,262.4,310.7
+scene_05049,independent,one stack,one stack,one stack,1.509,1.863,73.67,72.06,252.0,288.1
+scene_05064,independent,whole room,whole room,one stack,8.838,2.493,58.78,60.66,535.1,352.5
+scene_06034,independent,several stacks,several stacks,several stacks,4.417,5.069,283.99,246.09,279.8,300.5
+scene_06053,independent,no stored boards,no stored boards,no stored boards,0.0,0.0,70.28,75.94,20.0,20.0
+scene_06054,independent,one stack,one stack,one stack,8.876,6.855,278.79,311.65,345.5,304.7
+scene_06057,independent,one stack,one stack,one stack,0.556,0.61,27.6,26.0,169.3,181.7
+scene_06064,independent,one stack,one stack,one stack,0.964,1.437,31.15,32.75,221.9,281.6
+scene_08000,sites 00 and 08,whole room,whole room,whole room,3.129,3.247,30.31,30.25,449.0,454.9
+scene_08004,sites 00 and 08,no stored boards,no stored boards,no stored boards,0.0,0.0,42.06,33.64,20.0,20.0
+scene_08005,sites 00 and 08,several stacks,several stacks,several stacks,4.789,5.137,128.28,122.6,350.9,341.4
+scene_08006,sites 00 and 08,one stack,no stored boards,one stack,0.719,0.732,20.77,21.96,207.8,206.0
+scene_08007,sites 00 and 08,whole room,whole room,whole room,7.365,7.958,141.8,147.43,390.6,396.7
+scene_08008,sites 00 and 08,no stored boards,no stored boards,no stored boards,0.0,0.0,15.05,13.75,20.0,20.0
+scene_08009,sites 00 and 08,no stored boards,no stored boards,no stored boards,0.0,0.0,103.13,132.14,20.0,20.0
+scene_08010,sites 00 and 08,one stack,one stack,one stack,0.886,0.796,8.93,9.36,289.0,267.5
+scene_08011,sites 00 and 08,no stored boards,no stored boards,no stored boards,0.0,0.0,26.49,23.11,20.0,20.0
+scene_08012,sites 00 and 08,several stacks,several stacks,one stack,1.606,0.983,16.66,14.9,351.3,267.7
+scene_08013,sites 00 and 08,whole room,whole room,whole room,2.932,3.171,31.49,31.09,436.7,448.6
+scene_08018,sites 00 and 08,one stack,one stack,one stack,2.432,2.872,131.23,118.46,281.9,305.4
+scene_08020,sites 00 and 08,several stacks,several stacks,several stacks,2.808,2.86,118.77,125.51,306.9,304.9
+scene_08022,sites 00 and 08,one stack,one stack,one stack,1.799,1.971,203.14,197.74,209.0,221.8
+scene_08023,sites 00 and 08,one stack,one stack,several stacks,2.522,3.545,92.75,102.97,301.3,327.6
+scene_08024,sites 00 and 08,one stack,one stack,one stack,1.858,2.013,177.71,176.44,224.1,235.9
+scene_08036,sites 00 and 08,one stack,one stack,one stack,2.348,2.647,473.16,465.1,198.1,208.5
+scene_08039,sites 00 and 08,one stack,one stack,one stack,3.003,3.111,565.44,426.07,206.6,221.6
+scene_08040,sites 00 and 08,several stacks,several stacks,several stacks,7.917,8.032,477.07,408.24,294.5,304.9
+scene_08041,sites 00 and 08,no stored boards,no stored boards,no stored boards,0.0,0.0,28.23,32.09,20.0,20.0
+scene_08042,sites 00 and 08,one stack,one stack,one stack,0.141,0.148,32.4,32.99,80.7,82.3
+scene_08043,sites 00 and 08,one stack,one stack,one stack,1.307,1.301,297.32,252.39,160.2,165.8
+scene_08044,sites 00 and 08,several stacks,several stacks,several stacks,6.974,10.952,383.41,414.45,292.4,323.8
+scene_08047,sites 00 and 08,whole room,whole room,whole room,13.953,17.972,265.93,279.32,396.9,432.4
+scene_08049,sites 00 and 08,one stack,one stack,one stack,2.138,2.365,97.45,151.54,271.9,253.8
+scene_08051,sites 00 and 08,several stacks,several stacks,several stacks,22.111,26.124,1271.8,974.8,305.0,335.3
+scene_08052,sites 00 and 08,one stack,one stack,one stack,3.632,4.54,374.83,437.16,246.1,249.4
+scene_08053,sites 00 and 08,one stack,one stack,one stack,1.544,1.833,209.87,207.97,185.5,205.3
+scene_08057,sites 00 and 08,several stacks,several stacks,several stacks,0.871,1.032,142.22,96.17,150.2,184.9
+scene_08058,sites 00 and 08,no stored boards,no stored boards,no stored boards,0.0,0.0,21.03,25.61,20.0,20.0

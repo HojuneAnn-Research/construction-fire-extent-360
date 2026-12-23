@@ -1,0 +1,18 @@
+Data and pictures in this repository
+====================================
+
+The files in data/, results/ and examples/scenes/ and the animations in docs/ are released under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+They are derived from the laser scans of Rohbau3D, which are released under the same licence:
+
+    Rauch, L., Braml, T. (2025). Rohbau3D: A shell construction site 3D point cloud dataset.
+    Scientific Data 12, 1478. https://doi.org/10.1038/s41597-025-05827-7
+    Data: https://doi.org/10.60776/ZWJFI4
+
+Changes: the panoramas were rendered from the coloured scans. Depth maps, labels, line segments, rooms
+and stacks were computed from these panoramas and from the scans. Flames and smoke in the animations
+come from fire simulations; fine flames and light on the surfaces were added.
+
+The code is released under the MIT licence, see LICENSE.

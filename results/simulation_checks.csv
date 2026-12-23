@@ -1,0 +1,12 @@
+scene,change,cell_size,gas_temperature,time_of_376,time_of_second_stack,extent_simulated
+scene_08010,none,0.2,401.6,82,,whole room
+scene_08010,finer grid,0.1,401.0,153,,whole room
+scene_08010,ultra-fast growth,0.2,400.1,87,,whole room
+scene_08012,none,0.2,378.5,218,42,whole room
+scene_08012,finer grid,0.1,379.9,173,47,whole room
+scene_08012,ultra-fast growth,0.2,375.1,,51,several stacks
+scene_08013,none,0.2,462.8,79,55,whole room
+scene_08013,finer grid,0.1,445.9,76,34,whole room
+scene_08013,ultra-fast growth,0.2,584.3,122,102,whole room
+scene_05017,none,0.2,312.2,,,one stack
+scene_05017,fire starts in a pack of insulation,0.2,187.8,,24,several stacks

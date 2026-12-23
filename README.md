@@ -1,0 +1,126 @@
+# Potential size of a construction fire from one 360° image
+
+Insulation such as polyurethane and polystyrene foam is often stored in stacks inside buildings under construction. It burns easily, and a fire that reaches it can spread quickly ([National Fire Agency of Korea, 2025](https://m.korea.kr/news/policyNewsView.do?newsId=148939742)). The site manager sees the stacks but does not know how large the fire could become. This is why we started this study.
+
+The study estimates the potential size of the fire from a single 360° image. It finds the stacks that could burn and measures their size, the size of the room and the position of the stacks in it. From these it predicts whether a fire would stay at one stack, spread to other stacks or threaten the whole room.
+
+![Steps for one test scene](docs/overview.gif)
+
+*From one 360° image to the simulated fire, test scene 08047.*
+
+![Three test floors with the three extents](docs/extents.gif)
+
+*One floor of each class. The class is predicted from the 360° image, and the fire below it is simulated with FDS. Fine flames and light on the surfaces were added to the simulated flames.*
+
+## Paper
+
+> **Extent of fire spread on construction floors predicted from a single 360° image agrees with laser scans**<br>
+> Hojune Ann, Dongkyu Hwang, Jong-Jae Lee. Sejong University, Seoul, Republic of Korea. Manuscript in preparation for submission.
+
+This repository holds the code, the data and the results of the paper. The code also writes each room as an input file for the Fire Dynamics Simulator (FDS).
+
+## Results
+
+| | |
+|---|---|
+| Room, 382 scenes of nine sites | 88 % median overlap with the laser scan (61 to 75 % for published networks) |
+| Stacks, 58 objects | 0.14 m median error of the position, 5.5 % of the ignition distance |
+| Extent of the fire, 66 scenes with stored boards | same class as from the laser scan in 52 scenes with the outlines of SAM 3 alone, and in 56 scenes with 13 stacks drawn by hand |
+| FDS, 53 rooms | same class as from the equations in 50 rooms |
+
+`python results/summary.py` prints these numbers and the tables behind them.
+
+## Quick start
+
+```
+git clone https://github.com/HojuneAnn-Research/construction-fire-extent-360.git
+cd construction-fire-extent-360
+pip install -r requirements.txt
+python examples/one_scene.py scene_08047
+```
+
+The example starts from the depth maps, labels and line segments of the image, which are stored in `examples/scenes`. It runs the room network, closes the room, fits the stacks and predicts the extent in about half a minute without a graphics card:
+
+```
+scene_08047                      this run   paper    laser scan
+  floor area (m2)             266.0    265.9    279.3
+  heat release (MW)           13.93    13.95    17.97
+  hot layer (deg C)             397      397      432
+  extent                   whole room, whole room, whole room
+```
+
+It also draws the plan and writes the FDS input. The code was tested with Python 3.13 on Linux. Two small C files are compiled with `gcc` at the first call.
+
+### Your own numbers
+
+The prediction needs only the corners of the room and the boxes of the stacks (m), however they were measured:
+
+```python
+import sys
+
+sys.path.append("extent")
+from extent import Room, Stack, predict
+
+room = Room([[0, 0], [12, 0], [12, 8], [0, 8]], ceiling_height=3.0)
+# x, y, direction, length, width, height
+stacks = [Stack(2.0, 2.0, 0.0, 2.5, 1.25, 1.0), Stack(5.5, 2.0, 0.0, 2.5, 1.25, 1.0)]
+result = predict(stacks, room)
+print(result.name, f"{result.heat_release / 1000:.1f} MW, {result.gas_temperature:.0f} deg C")
+# whole room 8.0 MW, 470 deg C
+```
+
+A stack is taken as expanded polystyrene (EPS) unless another material is given, for example `Stack(..., material="PIR")`. The result is an estimate for research and does not replace a fire risk assessment.
+
+## Contents
+
+| File | Step |
+|---|---|
+| **`room/`** | **closed room from the cues of the image** |
+| `network.py`, `weights/room_network.pt` | the cues in the plan, the network and its three trained versions |
+| `closing.py` | end of the room at openings and narrow passages |
+| `wall_lines.py`, `straight_walls.py` | directions of the walls from the lines of the image, and the closed sequence of straight walls |
+| `stacks_in_room.py` | the room closed again around its stacks |
+| `synthetic_floors.py`, `training.py` | generator of the synthetic floors and training of the network |
+| `reference.py` | the same rules for the points of a laser scan |
+| **`stacks/`** | **boxes of the stacks from their outlines** |
+| `layers.py` | shape from the samples of SAM 3D Objects, fitted to the outline in 16 layers |
+| `distance.py` | distance from the edge of the floor and two depth maps |
+| `sheet_edges.py`, `sheet_box.py` | direction from the straight edges of the sheets, and the upright box of a stack of whole sheets |
+| `hidden.py` | parts of the outline that something nearer hides |
+| **`extent/`** | **fire** |
+| `extent.py` | heat release, groups of stacks that ignite each other, hot layer and class |
+| `fds_input.py` | FDS input of the same room |
+| **`data/`**, **`results/`**, **`examples/`** | rooms and stacks of the 66 scenes ([description](data/README.md)); errors of all rooms and stacks, classes and simulations; one scene from the cues to the FDS input |
+
+## Reproducing the results
+
+```
+python extent/extent.py data/scenes_66.json                     # classes of the 66 scenes
+python extent/fds_input.py data/scenes_66.json scene_08047 out  # FDS input of one scene
+mpiexec -n 5 fds scene_08047.fds                                # in the folder out, with FDS 6.11.1
+
+python room/synthetic_floors.py 1000000 4000 floors_0.npz       # first of eight files, 4000 floors each
+python room/training.py room_network.pt floors_*.npz --seed 0 1 2
+```
+
+The seeds of the eight files start at 1000000, 1100000, ... 1700000. The training needs a graphics card.
+
+## A new image
+
+The programs of other teams are not part of this repository and have to be installed from their own pages:
+
+| Input | Program |
+|---|---|
+| labels of the building and outlines of the stacks | [SAM 3](https://github.com/facebookresearch/sam3) |
+| depth maps | [PanDA](https://github.com/caozidong/PanDA), [DAP](https://github.com/Insta360-Research-Team/DAP), [DA²](https://github.com/EnVision-Research/DA-2) |
+| generated shapes of the stacks | [SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects) |
+
+[`data/README.md`](data/README.md) describes the arrays that the scripts read. The scripts that call these programs and cut the views of the panorama are not included.
+
+## Data and licence
+
+The code is released under the MIT licence ([LICENSE](LICENSE)). The data, results and pictures are released under CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)). They are derived from the laser scans of [Rohbau3D](https://github.com/RauchLukas/rohbau3d) (Rauch and Braml, 2025, [doi:10.1038/s41597-025-05827-7](https://doi.org/10.1038/s41597-025-05827-7), CC BY 4.0), from which the panoramas were rendered. The complete scans are available from [their authors](https://doi.org/10.60776/ZWJFI4).
+
+If you use this repository, please cite the paper. Its reference will be added after publication.
+
+This work was supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government (MSIT) (RS-2026-25484684).

@@ -1,0 +1,7 @@
+numpy
+scipy
+shapely>=2.0
+matplotlib
+opencv-python-headless
+torch
+pandas
